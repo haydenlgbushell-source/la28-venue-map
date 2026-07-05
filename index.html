@@ -673,19 +673,22 @@ svg.leaflet-image-layer.leaflet-interactive path {
   --bdr:#e2ddd8;--txt:#2d3748;--mut:#718096;--lgt:#a0aec0;
   --tel:#2d6a6a;--tlm:#4a9090;--grn:#3a7d44;--org:#d4721a;
   --red:#c0392b;--pur:#6b46a0;--pnk:#b83279;--gry:#64748b;
-  --gld:#e8a827;--hvr:#f7f4f0
+  --gld:#e8a827;--hvr:#f7f4f0;
+  /* long-form aliases (mobile nav/sheets were written against these) */
+  --header:var(--hdr);--gold:var(--gld);--border:var(--bdr);
+  --text:var(--txt);--muted:var(--mut);--light:var(--lgt)
 }
 html,body{height:100%;font-family:'Inter','Segoe UI',sans-serif;overflow:hidden}
 #hdr{height:54px;background:var(--hdr);display:flex;align-items:center;justify-content:space-between;padding:0 18px;z-index:1000;position:relative;box-shadow:0 2px 10px rgba(0,0,0,.3)}
 #logo{width:32px;height:32px;border-radius:7px;background:var(--gld);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:11px;color:#fff;flex-shrink:0}
 #htitle{color:#fff;font-weight:700;font-size:14px}
-#hsub{color:var(--sub);font-size:9px;letter-spacing:1.6px;text-transform:uppercase;margin-top:1px}
+#hsub{color:var(--sub);font-size:10px;letter-spacing:1.6px;text-transform:uppercase;margin-top:1px}
 #srch{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:6px;padding:6px 12px;color:#fff;font-size:12px;width:195px;outline:none;font-family:inherit}
 #srch::placeholder{color:rgba(255,255,255,.45)}
 #bdg{background:var(--gld);border-radius:20px;padding:5px 13px;font-size:11px;font-weight:700;color:#fff;white-space:nowrap}
 #body{display:flex;height:calc(100vh - 54px)}
 #sb{width:192px;background:var(--card);border-right:1px solid var(--bdr);display:flex;flex-direction:column;overflow-y:auto;flex-shrink:0;z-index:999}
-.slbl{padding:12px 15px 6px;font-size:9px;font-weight:700;letter-spacing:1.8px;color:var(--lgt);text-transform:uppercase}
+.slbl{padding:12px 15px 6px;font-size:10px;font-weight:700;letter-spacing:1.8px;color:var(--lgt);text-transform:uppercase}
 .zr{padding:7px 15px;cursor:pointer;border-left:3px solid transparent;display:flex;align-items:center;gap:7px;transition:background .1s;user-select:none}
 .zr:hover{background:var(--hvr)}.zr.on{background:var(--bg)}
 .zd{width:9px;height:9px;border-radius:50%;flex-shrink:0}
@@ -709,15 +712,15 @@ html,body{height:100%;font-family:'Inter','Segoe UI',sans-serif;overflow:hidden}
 #clr{margin-top:8px;font-size:10px;color:var(--lgt);background:none;border:1px solid var(--bdr);border-radius:4px;padding:3px 8px;cursor:pointer;font-family:inherit}
 #map-wrap{flex:1;position:relative;z-index:1}#map{width:100%;height:100%;}
 #rp{width:224px;background:var(--card);border-left:1px solid var(--bdr);display:flex;flex-direction:column;flex-shrink:0;z-index:999}
-#rph{padding:12px 15px 9px;border-bottom:1px solid var(--bdr);font-size:9px;font-weight:700;letter-spacing:1.8px;color:var(--lgt);text-transform:uppercase;flex-shrink:0}
+#rph{padding:12px 15px 9px;border-bottom:1px solid var(--bdr);font-size:10px;font-weight:700;letter-spacing:1.8px;color:var(--lgt);text-transform:uppercase;flex-shrink:0}
 #vl{overflow-y:auto;flex:1}
 .vr{padding:8px 13px;cursor:pointer;border-left:3px solid transparent;border-bottom:1px solid var(--bdr);display:flex;gap:8px;align-items:flex-start;transition:background .1s}
 .vr:hover{background:var(--hvr)}.vr.sel{background:var(--bg)}
-.vn{width:21px;height:21px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:800;flex-shrink:0;margin-top:1px}
+.vn{width:21px;height:21px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;flex-shrink:0;margin-top:1px}
 .vi{min-width:0}
 .vnm{font-size:11px;font-weight:500;color:var(--txt);line-height:1.35;margin-bottom:3px}
 .vr.sel .vnm{font-weight:700}
-.vtg{display:inline-block;font-size:9px;font-weight:600;border-radius:3px;padding:1px 5px}
+.vtg{display:inline-block;font-size:10px;font-weight:600;border-radius:3px;padding:1px 5px}
 .vsp{font-size:10px;color:var(--mut);margin-top:3px}
 #stbar{position:absolute;bottom:0;left:192px;right:224px;height:28px;background:rgba(45,74,90,.92);display:flex;align-items:center;padding:0 14px;gap:14px;z-index:999;pointer-events:none}
 .sbz{display:flex;align-items:center;gap:4px;font-size:10px;color:var(--sub)}
@@ -726,10 +729,10 @@ html,body{height:100%;font-family:'Inter','Segoe UI',sans-serif;overflow:hidden}
 .leaflet-popup-content-wrapper{border-radius:8px!important;padding:0!important;box-shadow:0 4px 20px rgba(0,0,0,.15)!important;border:1px solid #e2ddd8!important;overflow:hidden}
 .leaflet-popup-content{margin:0!important;width:auto!important}
 .pu{padding:12px 14px;min-width:220px;max-width:320px;font-family:'Inter','Segoe UI',sans-serif;max-height:70vh;overflow-y:auto}
-.put{font-size:9px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:4px}
+.put{font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:4px}
 .pun{font-size:13px;font-weight:700;color:#2d3748;margin-bottom:5px}
 .putg{display:flex;gap:5px;margin-bottom:8px;flex-wrap:wrap}
-.ptg{font-size:9px;font-weight:600;border-radius:4px;padding:2px 7px}
+.ptg{font-size:10px;font-weight:600;border-radius:4px;padding:2px 7px}
 .pus{font-size:11px;color:#718096;line-height:1.7}
 .puno{font-size:10px;color:#a0aec0;margin-top:5px;font-style:italic}
 /* Map style switcher */
@@ -768,7 +771,7 @@ html,body{height:100%;font-family:'Inter','Segoe UI',sans-serif;overflow:hidden}
 .leaflet-control-attribution{
   background:rgba(255,255,255,0.7)!important;
   backdrop-filter:blur(4px);
-  font-size:9px!important;
+  font-size:10px!important;
   border-radius:4px 0 0 0!important;
 }
 /* Smooth popup */
@@ -846,7 +849,7 @@ body.dark-map .style-btn.active{background:#4a9090;color:#fff;}
   border-right:1px solid #e2ddd8;overflow-y:auto;
 }
 .stop-row{display:flex;align-items:center;gap:6px;margin-bottom:6px;position:relative;}
-.stop-num{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:800;flex-shrink:0;color:#fff;}
+.stop-num{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;flex-shrink:0;color:#fff;}
 .stop-input{
   flex:1;border:1px solid #e2ddd8;border-radius:6px;
   padding:5px 8px;font-size:11px;color:#2d3748;
@@ -899,7 +902,7 @@ body.dark-map .style-btn.active{background:#4a9090;color:#fff;}
 .result-label{font-size:10px;color:#718096;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;}
 .result-meta{display:flex;gap:16px;}
 .result-meta-item{font-size:12px;color:#2d3748;}
-.result-meta-item span{display:block;font-size:9px;color:#a0aec0;text-transform:uppercase;letter-spacing:1px;}
+.result-meta-item span{display:block;font-size:10px;color:#a0aec0;text-transform:uppercase;letter-spacing:1px;}
 .leg-row{display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-top:1px solid #e2ddd8;margin-top:6px;}
 .leg-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:3px;}
 .leg-info{flex:1;}
@@ -993,17 +996,17 @@ body.dark-map .fav-item{color:#cbd5e1;border-color:#2d3748;}
 #venue-card-hero-img.loaded{opacity:1;}
 #venue-card-hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.7) 0%,transparent 60%);}
 #venue-card-hero-title{position:absolute;bottom:14px;left:16px;right:48px;color:#fff;font-size:18px;font-weight:800;line-height:1.25;text-shadow:0 1px 4px rgba(0,0,0,0.5);}
-#venue-card-hero-zone{position:absolute;top:12px;left:12px;font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:12px;color:#fff;}
+#venue-card-hero-zone{position:absolute;top:12px;left:12px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:12px;color:#fff;}
 #venue-card-close{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,0.4);border:none;color:#fff;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background 0.15s;z-index:10;}
 #venue-card-close:hover{background:rgba(0,0,0,0.7);}
 #venue-card-body{flex:1;overflow-y:auto;padding:0;}
 .vc-section{padding:14px 18px;border-bottom:1px solid #f0ede8;}
 .vc-section:last-child{border-bottom:none;}
-.vc-section-title{font-size:9px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:#a0aec0;margin-bottom:10px;}
+.vc-section-title{font-size:10px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:#a0aec0;margin-bottom:10px;}
 .vc-stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
 .vc-stat{background:#f7f4f0;border-radius:8px;padding:8px 6px;text-align:center;}
 .vc-stat-val{font-size:15px;font-weight:800;color:#2d3748;}
-.vc-stat-lbl{font-size:8px;color:#a0aec0;text-transform:uppercase;letter-spacing:0.8px;margin-top:2px;}
+.vc-stat-lbl{font-size:10px;color:#a0aec0;text-transform:uppercase;letter-spacing:0.8px;margin-top:2px;}
 .vc-weather-row{display:flex;gap:8px;}
 .vc-weather-day{flex:1;background:#f7f4f0;border-radius:8px;padding:10px 6px;text-align:center;}
 .vc-weather-day.today{background:#2d4a5a;}
@@ -1011,8 +1014,8 @@ body.dark-map .fav-item{color:#cbd5e1;border-color:#2d3748;}
 .vc-weather-day.today .vc-weather-lbl{color:#8fb3c5;}
 .vc-weather-icon{font-size:22px;margin-bottom:4px;}
 .vc-weather-temp{font-size:13px;font-weight:800;color:#2d3748;}
-.vc-weather-lbl{font-size:9px;color:#a0aec0;margin-top:2px;}
-.vc-weather-rain{font-size:9px;color:#4a9090;margin-top:2px;}
+.vc-weather-lbl{font-size:10px;color:#a0aec0;margin-top:2px;}
+.vc-weather-rain{font-size:10px;color:#4a9090;margin-top:2px;}
 .vc-session{display:flex;gap:10px;margin-bottom:8px;align-items:flex-start;}
 .vc-session-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:4px;}
 .vc-session-date{font-size:10px;font-weight:700;color:#2d3748;}
@@ -1065,28 +1068,28 @@ body.dark-map .vc-hotel-name{color:#cbd5e1;}
 #gameday-body{display:flex;flex:1;min-height:0;overflow:hidden;}
 #gameday-timeline{width:300px;flex-shrink:0;border-right:1px solid #1e3550;overflow-y:auto;padding:16px 0;background:#0d1628;}
 #gameday-content{flex:1;overflow-y:auto;padding:20px 24px;}
-.gd-section-hdr{font-size:9px;font-weight:700;letter-spacing:2px;color:#4a6080;text-transform:uppercase;padding:0 0;margin-bottom:12px;}
+.gd-section-hdr{font-size:10px;font-weight:700;letter-spacing:2px;color:#4a6080;text-transform:uppercase;padding:0 0;margin-bottom:12px;}
 .gd-event{padding:12px 20px;cursor:pointer;border-left:3px solid transparent;transition:all 0.15s;}
 .gd-event:hover,.gd-event.active{background:#1a2a42;}
 .gd-event.active{border-left-color:#e8a827;}
 .gd-event-time{font-size:10px;color:#4a6080;font-weight:600;}
 .gd-event-title{font-size:13px;font-weight:700;color:#e2e8f0;margin:2px 0;}
 .gd-event-venue{font-size:10px;color:#64748b;}
-.gd-aus-badge{display:inline-flex;align-items:center;gap:3px;background:#1a3a1a;border-radius:10px;padding:2px 7px;font-size:9px;font-weight:700;color:#90EE90;margin-top:3px;}
+.gd-aus-badge{display:inline-flex;align-items:center;gap:3px;background:#1a3a1a;border-radius:10px;padding:2px 7px;font-size:10px;font-weight:700;color:#90EE90;margin-top:3px;}
 .gd-countdown{background:linear-gradient(135deg,#0d1f35,#1a2a42);border:1px solid #1e3550;border-radius:12px;padding:20px 24px;margin-bottom:16px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
 .gd-countdown-units{display:flex;gap:12px;}
 .gd-countdown-unit{text-align:center;}
 .gd-countdown-num{font-size:32px;font-weight:900;color:#e8a827;font-variant-numeric:tabular-nums;line-height:1;}
-.gd-countdown-lbl{font-size:9px;color:#4a6080;text-transform:uppercase;letter-spacing:1px;margin-top:3px;}
+.gd-countdown-lbl{font-size:10px;color:#4a6080;text-transform:uppercase;letter-spacing:1px;margin-top:3px;}
 .gd-countdown-sep{font-size:28px;font-weight:900;color:#2d4a5a;line-height:1;padding-top:2px;}
 .gd-countdown-title{font-size:13px;font-weight:700;color:#e2e8f0;}
 .gd-countdown-sub{font-size:11px;color:#64748b;margin-top:3px;}
 .gd-weather-strip{display:flex;gap:10px;margin-bottom:16px;}
 .gd-weather-card{flex:1;background:#0d1f35;border:1px solid #1e3550;border-radius:10px;padding:12px 10px;text-align:center;}
-.gd-weather-venue{font-size:9px;color:#4a6080;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:5px;}
+.gd-weather-venue{font-size:10px;color:#4a6080;text-transform:uppercase;letter-spacing:0.8px;margin-bottom:5px;}
 .gd-weather-icon{font-size:24px;}
 .gd-weather-temp{font-size:14px;font-weight:800;color:#e8a827;margin-top:3px;}
-.gd-weather-desc{font-size:9px;color:#64748b;margin-top:2px;}
+.gd-weather-desc{font-size:10px;color:#64748b;margin-top:2px;}
 .gd-session-card{background:#0d1f35;border:1px solid #1e3550;border-radius:10px;padding:14px 16px;margin-bottom:10px;cursor:pointer;transition:border-color 0.15s;}
 .gd-session-card:hover{border-color:#2d6a6a;}
 .gd-session-card.aus{border-left:3px solid #e8a827;}
@@ -1115,7 +1118,7 @@ body.dark-map .vc-hotel-name{color:#cbd5e1;}
 .mob-nav-btn {
   display: flex; flex-direction: column; align-items: center;
   gap: 2px; background: none; border: none; color: var(--sub);
-  font-size: 9px; font-weight: 700; letter-spacing: 0.5px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.5px;
   cursor: pointer; font-family: inherit; padding: 4px 8px;
   text-transform: uppercase; min-width: 56px;
   transition: color 0.15s;
@@ -1197,7 +1200,7 @@ body.dark-map .vc-hotel-name{color:#cbd5e1;}
   #mobile-nav { display: flex; }
 
   /* Stbar spans full width */
-  #stbar { left: 0; right: 0; bottom: 56px; font-size: 9px; }
+  #stbar { left: 0; right: 0; bottom: 56px; font-size: 10px; }
   #sbzs { display: none !important; }
 
   /* Route panel full width */
@@ -1227,8 +1230,9 @@ body.dark-map .vc-hotel-name{color:#cbd5e1;}
   #intro-stats { gap: 20px; }
   .intro-stat-val { font-size: 22px; }
 
-  /* Style switcher */
-  #style-switcher { top: 8px; }
+  /* Style switcher: pin to top only (top+bottom together stretched it
+     into a full-height column) */
+  #style-switcher { top: 8px; bottom: auto; }
   .style-btn { padding: 4px 10px; font-size: 10px; }
 
   /* Zoom controls */
@@ -1247,7 +1251,7 @@ body.dark-map .vc-hotel-name{color:#cbd5e1;}
   #intro-title { font-size: 20px; }
   #intro-stats { gap: 14px; }
   .intro-stat-val { font-size: 18px; }
-  .mob-nav-btn { min-width: 44px; font-size: 8px; }
+  .mob-nav-btn { min-width: 44px; font-size: 10px; }
   .mob-nav-btn .mob-icon { font-size: 18px; }
 }
 
@@ -1259,6 +1263,142 @@ body.dark-map .mob-sheet { background: #1a2535; }
 body.dark-map .mob-sheet-handle { background: #2d3748; }
 body.dark-map .mob-sheet-header { color: #e2e8f0; border-color: #2d3748; }
 
+/* ══════════════════════════════════════════════════════════════
+   Review-pass additions: layout fixes, dark-mode completion,
+   clustering, legend, motion, accessibility
+   ══════════════════════════════════════════════════════════════ */
+
+/* Mobile sheets: hidden entirely outside the mobile breakpoint
+   (previously their top 56px peeked above the bottom of the
+   viewport on desktop, where #mobile-nav is not shown) */
+.mob-sheet { display: none; }
+@media (max-width: 600px) {
+  .mob-sheet { display: flex; }
+}
+
+/* Marker cluster plugin (inlined MarkerCluster.css) */
+.leaflet-cluster-anim .leaflet-marker-icon, .leaflet-cluster-anim .leaflet-marker-shadow {
+  transition: transform 0.3s ease-out, opacity 0.3s ease-in;
+}
+.leaflet-cluster-spider-leg {
+  transition: stroke-dashoffset 0.3s ease-out, stroke-opacity 0.3s ease-in;
+}
+.vcluster {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: #2d4a5a; border: 3px solid #fff;
+  color: #fff; font-weight: 800; font-size: 12px;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  font-family: sans-serif;
+}
+body.dark-map .vcluster { border-color: #1a2535; }
+
+/* Animated transport flows */
+@keyframes flowDash { to { stroke-dashoffset: -60; } }
+.flow-line { animation: flowDash 3s linear infinite; }
+
+/* Interactive legend */
+#map-legend {
+  background: #fff; border: 1px solid #e2ddd8; border-radius: 8px;
+  font-family: sans-serif; font-size: 11px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.1); min-width: 155px;
+  margin-bottom: 32px; overflow: hidden;
+}
+#map-legend-hdr {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 8px 13px 6px; cursor: pointer;
+}
+#map-legend-hdr span {
+  font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+  color: #a0aec0; text-transform: uppercase;
+}
+#map-legend-body { padding: 0 13px 10px; }
+#map-legend.collapsed #map-legend-body { display: none; }
+.lg-row {
+  display: flex; align-items: center; gap: 6px; margin-bottom: 4px;
+  cursor: pointer; border-radius: 4px; padding: 1px 3px; margin-left: -3px;
+}
+.lg-row:hover { background: #f0ede8; }
+.lg-row.active { font-weight: 700; }
+body.dark-map #map-legend { background: #1a2535; border-color: #2d3748; color: #cbd5e1; }
+body.dark-map .lg-row:hover { background: #243044; }
+
+/* Dark-mode completion: sidebar toggles, cards, panels, controls */
+body.dark-map .ltl { color: #94a3b8; }
+body.dark-map .ltr:hover { background: #243044; }
+body.dark-map .tgl.off { background: #2d3748; }
+body.dark-map .vsp { color: #64748b; }
+body.dark-map #style-switcher { background: #1a2535; border-color: #2d3748; }
+body.dark-map .style-btn { color: #94a3b8; }
+body.dark-map .style-btn.active { background: #243044; color: #e2e8f0; }
+body.dark-map #route-panel { background: #1a2535; border-color: #2d3748; }
+body.dark-map #route-header { background: #0d1628; color: #e2e8f0; border-color: #2d3748; }
+body.dark-map .stop-input { background: #243044; border-color: #2d3748; color: #e2e8f0; }
+body.dark-map .stop-dropdown { background: #1a2535; border-color: #2d3748; }
+body.dark-map .dd-item { color: #cbd5e1; }
+body.dark-map .dd-item:hover { background: #243044; }
+body.dark-map .mode-btn { background: #243044; border-color: #2d3748; color: #94a3b8; }
+body.dark-map .result-card { background: #243044; }
+body.dark-map #venue-card { background: #1a2535; }
+body.dark-map #venue-card-body { background: #1a2535; }
+body.dark-map .vc-section { border-color: #2d3748; }
+body.dark-map .vc-section-title { color: #4a6080; }
+body.dark-map .vc-stat { background: #243044; }
+body.dark-map .vc-stat-val { color: #e2e8f0; }
+body.dark-map .vc-weather-day { background: #243044; }
+body.dark-map .vc-weather-temp { color: #e2e8f0; }
+body.dark-map .vc-session-date { color: #cbd5e1; }
+body.dark-map .vc-hotel-name { color: #cbd5e1; }
+body.dark-map .vc-action-btn { background: #243044; border-color: #2d3748; color: #cbd5e1; }
+body.dark-map #schedule-bar { background: #1a2535; border-color: #2d3748; }
+body.dark-map #day-label, body.dark-map #day-count { color: #cbd5e1; }
+body.dark-map .fav-item span { color: #cbd5e1; }
+body.dark-map #srch { background: #243044; border-color: #2d3748; color: #e2e8f0; }
+
+/* Keyboard focus visibility */
+.vr:focus-visible, .ltr:focus-visible, .zr:focus-visible {
+  outline: 2px solid #e8a827; outline-offset: -2px;
+}
+button:focus-visible { outline: 2px solid #e8a827; outline-offset: 1px; }
+
+/* Intro skip affordance */
+#intro-skip {
+  font-size: 11px; color: #4a6080; margin-top: 4px;
+  letter-spacing: 1px; text-transform: uppercase;
+}
+#intro-overlay { cursor: pointer; }
+
+/* Game Day transfer alerts */
+.gd-transfer-row {
+  display: flex; align-items: center; gap: 10px;
+  background: #12203a; border: 1px solid #1e3550; border-radius: 8px;
+  padding: 8px 12px; margin-bottom: 6px; font-size: 11px; color: #cbd5e1;
+}
+.gd-transfer-badge {
+  flex-shrink: 0; font-weight: 800; font-size: 10px;
+  padding: 3px 8px; border-radius: 10px; color: #fff;
+}
+
+/* Sidebar action buttons (favourites routing, export) */
+.sb-action-btn {
+  display: block; width: calc(100% - 30px); margin: 4px 15px;
+  background: none; border: 1px solid #e2ddd8; border-radius: 6px;
+  padding: 6px 10px; font-size: 11px; color: #718096;
+  cursor: pointer; font-family: inherit; text-align: left;
+}
+.sb-action-btn:hover { background: #f0ede8; }
+body.dark-map .sb-action-btn { border-color: #2d3748; color: #94a3b8; }
+body.dark-map .sb-action-btn:hover { background: #243044; }
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .flow-line { animation: none; }
+}
 </style>
 </head>
 <body>
@@ -1275,6 +1415,7 @@ body.dark-map .mob-sheet-header { color: #e2e8f0; border-color: #2d3748; }
     </div>
     <div id="intro-bar"><div id="intro-bar-fill"></div></div>
     <div id="intro-label">Loading map data...</div>
+    <div id="intro-skip">Click anywhere to skip</div>
   </div>
 </div>
 
@@ -1298,6 +1439,8 @@ body.dark-map .mob-sheet-header { color: #e2e8f0; border-color: #2d3748; }
       <div class="gd-weather-strip" id="gd-weather-strip"></div>
       <div class="gd-section-hdr" style="margin-top:8px">Australian Sessions</div>
       <div id="gd-aus-sessions"></div>
+      <div class="gd-section-hdr" id="gd-transfer-hdr" style="margin-top:12px;display:none">Transfer Alerts (est. drive between AUS venues)</div>
+      <div id="gd-transfers"></div>
       <div class="gd-section-hdr" style="margin-top:12px">All Venues Active</div>
       <div id="gd-all-sessions"></div>
     </div>
@@ -1332,7 +1475,7 @@ body.dark-map .mob-sheet-header { color: #e2e8f0; border-color: #2d3748; }
     <div><div id="htitle">LA28 Olympic Venues</div><div id="hsub">Interactive Map · AOC Operations</div></div>
   </div>
   <div style="display:flex;align-items:center;gap:10px">
-    <input id="srch" type="text" placeholder="Search venue or sport…" oninput="doFilter()"/>
+    <input id="srch" type="text" placeholder="Search venue or sport… ( / )" aria-label="Search venues by name, sport or zone" oninput="onSearchInput()"/>
     <button id="route-toggle-btn" onclick="toggleRoutePanel()">🗺 Route Planner</button>
     <button onclick="openGameDay()" style="background:#e8a827;border:none;border-radius:6px;padding:6px 12px;color:#fff;font-size:11px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap">Game Day</button>
     <button onclick="toggleScheduleMode()" style="background:#3a7d44;border:none;border-radius:6px;padding:6px 12px;color:#fff;font-size:11px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap">📅 Schedule</button>
@@ -1353,12 +1496,14 @@ body.dark-map .mob-sheet-header { color: #e2e8f0; border-color: #2d3748; }
     <div class="ltr" onclick="togLyr('accommodation')"><div class="tgl on" id="tg-accommodation"></div><span class="ltl">AOC Accommodation</span></div>
     <div class="ltr" onclick="togLyr('accred')"><div class="tgl off" id="tg-accred"></div><span class="ltl">Accreditation Zones</span></div>
     <div class="ltr" onclick="togLyr('parking')"><div class="tgl off" id="tg-parking"></div><span class="ltl">Parking Zones</span></div>
-    <div class="ltr" onclick="togLyr('rings')"><div class="tgl off" id="tg-rings"></div><span class="ltl">Distance Rings (5/10/15km)</span></div>
+    <div class="ltr" onclick="togLyr('rings')"><div class="tgl off" id="tg-rings"></div><span class="ltl">Travel Rings (est. drive time)</span></div>
     <div class="ltr" onclick="togLyr('shuttles')"><div class="tgl off" id="tg-shuttles"></div><span class="ltl">Shuttle Routes</span></div>
     <div class="ltr" onclick="togLyr('delegation')"><div class="tgl off" id="tg-delegation"></div><span class="ltl">🇦🇺 AUS Delegation Today</span></div>
     <div class="dvd"></div>
     <div class="slbl">⭐ Favourites</div>
     <div id="fav-list"><div style="padding:8px 15px;font-size:11px;color:#a0aec0">Click ☆ on any venue to save</div></div>
+    <button class="sb-action-btn" id="route-favs-btn" onclick="routeFavourites()" style="display:none">🗺 Route my favourites</button>
+    <button class="sb-action-btn" onclick="exportGeoJSON()">⬇ Export GeoJSON</button>
     <div class="dvd" id="sdv" style="display:none"></div>
     <div class="slbl" id="slb" style="display:none">Selected</div>
     <div id="selcard"><div id="selinn">
@@ -1386,6 +1531,7 @@ body.dark-map .mob-sheet-header { color: #e2e8f0; border-color: #2d3748; }
 
 <!-- Schedule Bar -->
 <div id="schedule-bar">
+  <button class="day-nav" id="sched-play-btn" onclick="togglePlayback()" title="Play through all days">▶</button>
   <button class="day-nav" onclick="changeDay(-1)">◀</button>
   <input type="range" id="day-slider" min="-2" max="16" value="0" oninput="setDay(parseInt(this.value))"/>
   <button class="day-nav" onclick="changeDay(1)">▶</button>
@@ -1447,6 +1593,11 @@ body.dark-map .mob-sheet-header { color: #e2e8f0; border-color: #2d3748; }
 //# sourceMappingURL=leaflet.js.map
 </script>
 <script>
+/* Leaflet.markercluster 1.5.3 — https://github.com/Leaflet/Leaflet.markercluster (inlined) */
+!function(e,t){"object"==typeof exports&&"undefined"!=typeof module?t(exports):"function"==typeof define&&define.amd?define(["exports"],t):t(((e=e||self).Leaflet=e.Leaflet||{},e.Leaflet.markercluster={}))}(this,function(e){"use strict";var t=L.MarkerClusterGroup=L.FeatureGroup.extend({options:{maxClusterRadius:80,iconCreateFunction:null,clusterPane:L.Marker.prototype.options.pane,spiderfyOnEveryZoom:!1,spiderfyOnMaxZoom:!0,showCoverageOnHover:!0,zoomToBoundsOnClick:!0,singleMarkerMode:!1,disableClusteringAtZoom:null,removeOutsideVisibleBounds:!0,animate:!0,animateAddingMarkers:!1,spiderfyShapePositions:null,spiderfyDistanceMultiplier:1,spiderLegPolylineOptions:{weight:1.5,color:"#222",opacity:.5},chunkedLoading:!1,chunkInterval:200,chunkDelay:50,chunkProgress:null,polygonOptions:{}},initialize:function(e){L.Util.setOptions(this,e),this.options.iconCreateFunction||(this.options.iconCreateFunction=this._defaultIconCreateFunction),this._featureGroup=L.featureGroup(),this._featureGroup.addEventParent(this),this._nonPointGroup=L.featureGroup(),this._nonPointGroup.addEventParent(this),this._inZoomAnimation=0,this._needsClustering=[],this._needsRemoving=[],this._currentShownBounds=null,this._queue=[],this._childMarkerEventHandlers={dragstart:this._childMarkerDragStart,move:this._childMarkerMoved,dragend:this._childMarkerDragEnd};var t=L.DomUtil.TRANSITION&&this.options.animate;L.extend(this,t?this._withAnimation:this._noAnimation),this._markerCluster=t?L.MarkerCluster:L.MarkerClusterNonAnimated},addLayer:function(e){if(e instanceof L.LayerGroup)return this.addLayers([e]);if(!e.getLatLng)return this._nonPointGroup.addLayer(e),this.fire("layeradd",{layer:e}),this;if(!this._map)return this._needsClustering.push(e),this.fire("layeradd",{layer:e}),this;if(this.hasLayer(e))return this;this._unspiderfy&&this._unspiderfy(),this._addLayer(e,this._maxZoom),this.fire("layeradd",{layer:e}),this._topClusterLevel._recalculateBounds(),this._refreshClustersIcons();var t=e,i=this._zoom;if(e.__parent)for(;t.__parent._zoom>=i;)t=t.__parent;return this._currentShownBounds.contains(t.getLatLng())&&(this.options.animateAddingMarkers?this._animationAddLayer(e,t):this._animationAddLayerNonAnimated(e,t)),this},removeLayer:function(e){return e instanceof L.LayerGroup?this.removeLayers([e]):(e.getLatLng?this._map?e.__parent&&(this._unspiderfy&&(this._unspiderfy(),this._unspiderfyLayer(e)),this._removeLayer(e,!0),this.fire("layerremove",{layer:e}),this._topClusterLevel._recalculateBounds(),this._refreshClustersIcons(),e.off(this._childMarkerEventHandlers,this),this._featureGroup.hasLayer(e)&&(this._featureGroup.removeLayer(e),e.clusterShow&&e.clusterShow())):(!this._arraySplice(this._needsClustering,e)&&this.hasLayer(e)&&this._needsRemoving.push({layer:e,latlng:e._latlng}),this.fire("layerremove",{layer:e})):(this._nonPointGroup.removeLayer(e),this.fire("layerremove",{layer:e})),this)},addLayers:function(n,s){if(!L.Util.isArray(n))return this.addLayer(n);var o,a=this._featureGroup,h=this._nonPointGroup,l=this.options.chunkedLoading,u=this.options.chunkInterval,_=this.options.chunkProgress,d=n.length,p=0,c=!0;if(this._map){var f=(new Date).getTime(),m=L.bind(function(){var e=(new Date).getTime();for(this._map&&this._unspiderfy&&this._unspiderfy();p<d;p++){if(l&&p%200==0){var t=(new Date).getTime()-e;if(u<t)break}if((o=n[p])instanceof L.LayerGroup)c&&(n=n.slice(),c=!1),this._extractNonGroupLayers(o,n),d=n.length;else if(o.getLatLng){if(!this.hasLayer(o)&&(this._addLayer(o,this._maxZoom),s||this.fire("layeradd",{layer:o}),o.__parent&&2===o.__parent.getChildCount())){var i=o.__parent.getAllChildMarkers(),r=i[0]===o?i[1]:i[0];a.removeLayer(r)}}else h.addLayer(o),s||this.fire("layeradd",{layer:o})}_&&_(p,d,(new Date).getTime()-f),p===d?(this._topClusterLevel._recalculateBounds(),this._refreshClustersIcons(),this._topClusterLevel._recursivelyAddChildrenToMap(null,this._zoom,this._currentShownBounds)):setTimeout(m,this.options.chunkDelay)},this);m()}else for(var e=this._needsClustering;p<d;p++)(o=n[p])instanceof L.LayerGroup?(c&&(n=n.slice(),c=!1),this._extractNonGroupLayers(o,n),d=n.length):o.getLatLng?this.hasLayer(o)||e.push(o):h.addLayer(o);return this},removeLayers:function(e){var t,i,r=e.length,n=this._featureGroup,s=this._nonPointGroup,o=!0;if(!this._map){for(t=0;t<r;t++)(i=e[t])instanceof L.LayerGroup?(o&&(e=e.slice(),o=!1),this._extractNonGroupLayers(i,e),r=e.length):(this._arraySplice(this._needsClustering,i),s.removeLayer(i),this.hasLayer(i)&&this._needsRemoving.push({layer:i,latlng:i._latlng}),this.fire("layerremove",{layer:i}));return this}if(this._unspiderfy){this._unspiderfy();var a=e.slice(),h=r;for(t=0;t<h;t++)(i=a[t])instanceof L.LayerGroup?(this._extractNonGroupLayers(i,a),h=a.length):this._unspiderfyLayer(i)}for(t=0;t<r;t++)(i=e[t])instanceof L.LayerGroup?(o&&(e=e.slice(),o=!1),this._extractNonGroupLayers(i,e),r=e.length):i.__parent?(this._removeLayer(i,!0,!0),this.fire("layerremove",{layer:i}),n.hasLayer(i)&&(n.removeLayer(i),i.clusterShow&&i.clusterShow())):(s.removeLayer(i),this.fire("layerremove",{layer:i}));return this._topClusterLevel._recalculateBounds(),this._refreshClustersIcons(),this._topClusterLevel._recursivelyAddChildrenToMap(null,this._zoom,this._currentShownBounds),this},clearLayers:function(){return this._map||(this._needsClustering=[],this._needsRemoving=[],delete this._gridClusters,delete this._gridUnclustered),this._noanimationUnspiderfy&&this._noanimationUnspiderfy(),this._featureGroup.clearLayers(),this._nonPointGroup.clearLayers(),this.eachLayer(function(e){e.off(this._childMarkerEventHandlers,this),delete e.__parent},this),this._map&&this._generateInitialClusters(),this},getBounds:function(){var e=new L.LatLngBounds;this._topClusterLevel&&e.extend(this._topClusterLevel._bounds);for(var t=this._needsClustering.length-1;0<=t;t--)e.extend(this._needsClustering[t].getLatLng());return e.extend(this._nonPointGroup.getBounds()),e},eachLayer:function(e,t){var i,r,n,s=this._needsClustering.slice(),o=this._needsRemoving;for(this._topClusterLevel&&this._topClusterLevel.getAllChildMarkers(s),r=s.length-1;0<=r;r--){for(i=!0,n=o.length-1;0<=n;n--)if(o[n].layer===s[r]){i=!1;break}i&&e.call(t,s[r])}this._nonPointGroup.eachLayer(e,t)},getLayers:function(){var t=[];return this.eachLayer(function(e){t.push(e)}),t},getLayer:function(t){var i=null;return t=parseInt(t,10),this.eachLayer(function(e){L.stamp(e)===t&&(i=e)}),i},hasLayer:function(e){if(!e)return!1;var t,i=this._needsClustering;for(t=i.length-1;0<=t;t--)if(i[t]===e)return!0;for(t=(i=this._needsRemoving).length-1;0<=t;t--)if(i[t].layer===e)return!1;return!(!e.__parent||e.__parent._group!==this)||this._nonPointGroup.hasLayer(e)},zoomToShowLayer:function(e,t){var i=this._map;"function"!=typeof t&&(t=function(){});var r=function(){!i.hasLayer(e)&&!i.hasLayer(e.__parent)||this._inZoomAnimation||(this._map.off("moveend",r,this),this.off("animationend",r,this),i.hasLayer(e)?t():e.__parent._icon&&(this.once("spiderfied",t,this),e.__parent.spiderfy()))};e._icon&&this._map.getBounds().contains(e.getLatLng())?t():e.__parent._zoom<Math.round(this._map._zoom)?(this._map.on("moveend",r,this),this._map.panTo(e.getLatLng())):(this._map.on("moveend",r,this),this.on("animationend",r,this),e.__parent.zoomToBounds())},onAdd:function(e){var t,i,r;if(this._map=e,!isFinite(this._map.getMaxZoom()))throw"Map has no maxZoom specified";for(this._featureGroup.addTo(e),this._nonPointGroup.addTo(e),this._gridClusters||this._generateInitialClusters(),this._maxLat=e.options.crs.projection.MAX_LATITUDE,t=0,i=this._needsRemoving.length;t<i;t++)(r=this._needsRemoving[t]).newlatlng=r.layer._latlng,r.layer._latlng=r.latlng;for(t=0,i=this._needsRemoving.length;t<i;t++)r=this._needsRemoving[t],this._removeLayer(r.layer,!0),r.layer._latlng=r.newlatlng;this._needsRemoving=[],this._zoom=Math.round(this._map._zoom),this._currentShownBounds=this._getExpandedVisibleBounds(),this._map.on("zoomend",this._zoomEnd,this),this._map.on("moveend",this._moveEnd,this),this._spiderfierOnAdd&&this._spiderfierOnAdd(),this._bindEvents(),i=this._needsClustering,this._needsClustering=[],this.addLayers(i,!0)},onRemove:function(e){e.off("zoomend",this._zoomEnd,this),e.off("moveend",this._moveEnd,this),this._unbindEvents(),this._map._mapPane.className=this._map._mapPane.className.replace(" leaflet-cluster-anim",""),this._spiderfierOnRemove&&this._spiderfierOnRemove(),delete this._maxLat,this._hideCoverage(),this._featureGroup.remove(),this._nonPointGroup.remove(),this._featureGroup.clearLayers(),this._map=null},getVisibleParent:function(e){for(var t=e;t&&!t._icon;)t=t.__parent;return t||null},_arraySplice:function(e,t){for(var i=e.length-1;0<=i;i--)if(e[i]===t)return e.splice(i,1),!0},_removeFromGridUnclustered:function(e,t){for(var i=this._map,r=this._gridUnclustered,n=Math.floor(this._map.getMinZoom());n<=t&&r[t].removeObject(e,i.project(e.getLatLng(),t));t--);},_childMarkerDragStart:function(e){e.target.__dragStart=e.target._latlng},_childMarkerMoved:function(e){if(!this._ignoreMove&&!e.target.__dragStart){var t=e.target._popup&&e.target._popup.isOpen();this._moveChild(e.target,e.oldLatLng,e.latlng),t&&e.target.openPopup()}},_moveChild:function(e,t,i){e._latlng=t,this.removeLayer(e),e._latlng=i,this.addLayer(e)},_childMarkerDragEnd:function(e){var t=e.target.__dragStart;delete e.target.__dragStart,t&&this._moveChild(e.target,t,e.target._latlng)},_removeLayer:function(e,t,i){var r=this._gridClusters,n=this._gridUnclustered,s=this._featureGroup,o=this._map,a=Math.floor(this._map.getMinZoom());t&&this._removeFromGridUnclustered(e,this._maxZoom);var h,l=e.__parent,u=l._markers;for(this._arraySplice(u,e);l&&(l._childCount--,l._boundsNeedUpdate=!0,!(l._zoom<a));)t&&l._childCount<=1?(h=l._markers[0]===e?l._markers[1]:l._markers[0],r[l._zoom].removeObject(l,o.project(l._cLatLng,l._zoom)),n[l._zoom].addObject(h,o.project(h.getLatLng(),l._zoom)),this._arraySplice(l.__parent._childClusters,l),l.__parent._markers.push(h),h.__parent=l.__parent,l._icon&&(s.removeLayer(l),i||s.addLayer(h))):l._iconNeedsUpdate=!0,l=l.__parent;delete e.__parent},_isOrIsParent:function(e,t){for(;t;){if(e===t)return!0;t=t.parentNode}return!1},fire:function(e,t,i){if(t&&t.layer instanceof L.MarkerCluster){if(t.originalEvent&&this._isOrIsParent(t.layer._icon,t.originalEvent.relatedTarget))return;e="cluster"+e}L.FeatureGroup.prototype.fire.call(this,e,t,i)},listens:function(e,t){return L.FeatureGroup.prototype.listens.call(this,e,t)||L.FeatureGroup.prototype.listens.call(this,"cluster"+e,t)},_defaultIconCreateFunction:function(e){var t=e.getChildCount(),i=" marker-cluster-";return i+=t<10?"small":t<100?"medium":"large",new L.DivIcon({html:"<div><span>"+t+"</span></div>",className:"marker-cluster"+i,iconSize:new L.Point(40,40)})},_bindEvents:function(){var e=this._map,t=this.options.spiderfyOnMaxZoom,i=this.options.showCoverageOnHover,r=this.options.zoomToBoundsOnClick,n=this.options.spiderfyOnEveryZoom;(t||r||n)&&this.on("clusterclick clusterkeypress",this._zoomOrSpiderfy,this),i&&(this.on("clustermouseover",this._showCoverage,this),this.on("clustermouseout",this._hideCoverage,this),e.on("zoomend",this._hideCoverage,this))},_zoomOrSpiderfy:function(e){var t=e.layer,i=t;if("clusterkeypress"!==e.type||!e.originalEvent||13===e.originalEvent.keyCode){for(;1===i._childClusters.length;)i=i._childClusters[0];i._zoom===this._maxZoom&&i._childCount===t._childCount&&this.options.spiderfyOnMaxZoom?t.spiderfy():this.options.zoomToBoundsOnClick&&t.zoomToBounds(),this.options.spiderfyOnEveryZoom&&t.spiderfy(),e.originalEvent&&13===e.originalEvent.keyCode&&this._map._container.focus()}},_showCoverage:function(e){var t=this._map;this._inZoomAnimation||(this._shownPolygon&&t.removeLayer(this._shownPolygon),2<e.layer.getChildCount()&&e.layer!==this._spiderfied&&(this._shownPolygon=new L.Polygon(e.layer.getConvexHull(),this.options.polygonOptions),t.addLayer(this._shownPolygon)))},_hideCoverage:function(){this._shownPolygon&&(this._map.removeLayer(this._shownPolygon),this._shownPolygon=null)},_unbindEvents:function(){var e=this.options.spiderfyOnMaxZoom,t=this.options.showCoverageOnHover,i=this.options.zoomToBoundsOnClick,r=this.options.spiderfyOnEveryZoom,n=this._map;(e||i||r)&&this.off("clusterclick clusterkeypress",this._zoomOrSpiderfy,this),t&&(this.off("clustermouseover",this._showCoverage,this),this.off("clustermouseout",this._hideCoverage,this),n.off("zoomend",this._hideCoverage,this))},_zoomEnd:function(){this._map&&(this._mergeSplitClusters(),this._zoom=Math.round(this._map._zoom),this._currentShownBounds=this._getExpandedVisibleBounds())},_moveEnd:function(){if(!this._inZoomAnimation){var e=this._getExpandedVisibleBounds();this._topClusterLevel._recursivelyRemoveChildrenFromMap(this._currentShownBounds,Math.floor(this._map.getMinZoom()),this._zoom,e),this._topClusterLevel._recursivelyAddChildrenToMap(null,Math.round(this._map._zoom),e),this._currentShownBounds=e}},_generateInitialClusters:function(){var e=Math.ceil(this._map.getMaxZoom()),t=Math.floor(this._map.getMinZoom()),i=this.options.maxClusterRadius,r=i;"function"!=typeof i&&(r=function(){return i}),null!==this.options.disableClusteringAtZoom&&(e=this.options.disableClusteringAtZoom-1),this._maxZoom=e,this._gridClusters={},this._gridUnclustered={};for(var n=e;t<=n;n--)this._gridClusters[n]=new L.DistanceGrid(r(n)),this._gridUnclustered[n]=new L.DistanceGrid(r(n));this._topClusterLevel=new this._markerCluster(this,t-1)},_addLayer:function(e,t){var i,r,n=this._gridClusters,s=this._gridUnclustered,o=Math.floor(this._map.getMinZoom());for(this.options.singleMarkerMode&&this._overrideMarkerIcon(e),e.on(this._childMarkerEventHandlers,this);o<=t;t--){i=this._map.project(e.getLatLng(),t);var a=n[t].getNearObject(i);if(a)return a._addChild(e),void(e.__parent=a);if(a=s[t].getNearObject(i)){var h=a.__parent;h&&this._removeLayer(a,!1);var l=new this._markerCluster(this,t,a,e);n[t].addObject(l,this._map.project(l._cLatLng,t)),a.__parent=l;var u=e.__parent=l;for(r=t-1;r>h._zoom;r--)u=new this._markerCluster(this,r,u),n[r].addObject(u,this._map.project(a.getLatLng(),r));return h._addChild(u),void this._removeFromGridUnclustered(a,t)}s[t].addObject(e,i)}this._topClusterLevel._addChild(e),e.__parent=this._topClusterLevel},_refreshClustersIcons:function(){this._featureGroup.eachLayer(function(e){e instanceof L.MarkerCluster&&e._iconNeedsUpdate&&e._updateIcon()})},_enqueue:function(e){this._queue.push(e),this._queueTimeout||(this._queueTimeout=setTimeout(L.bind(this._processQueue,this),300))},_processQueue:function(){for(var e=0;e<this._queue.length;e++)this._queue[e].call(this);this._queue.length=0,clearTimeout(this._queueTimeout),this._queueTimeout=null},_mergeSplitClusters:function(){var e=Math.round(this._map._zoom);this._processQueue(),this._zoom<e&&this._currentShownBounds.intersects(this._getExpandedVisibleBounds())?(this._animationStart(),this._topClusterLevel._recursivelyRemoveChildrenFromMap(this._currentShownBounds,Math.floor(this._map.getMinZoom()),this._zoom,this._getExpandedVisibleBounds()),this._animationZoomIn(this._zoom,e)):this._zoom>e?(this._animationStart(),this._animationZoomOut(this._zoom,e)):this._moveEnd()},_getExpandedVisibleBounds:function(){return this.options.removeOutsideVisibleBounds?L.Browser.mobile?this._checkBoundsMaxLat(this._map.getBounds()):this._checkBoundsMaxLat(this._map.getBounds().pad(1)):this._mapBoundsInfinite},_checkBoundsMaxLat:function(e){var t=this._maxLat;return void 0!==t&&(e.getNorth()>=t&&(e._northEast.lat=1/0),e.getSouth()<=-t&&(e._southWest.lat=-1/0)),e},_animationAddLayerNonAnimated:function(e,t){if(t===e)this._featureGroup.addLayer(e);else if(2===t._childCount){t._addToMap();var i=t.getAllChildMarkers();this._featureGroup.removeLayer(i[0]),this._featureGroup.removeLayer(i[1])}else t._updateIcon()},_extractNonGroupLayers:function(e,t){var i,r=e.getLayers(),n=0;for(t=t||[];n<r.length;n++)(i=r[n])instanceof L.LayerGroup?this._extractNonGroupLayers(i,t):t.push(i);return t},_overrideMarkerIcon:function(e){return e.options.icon=this.options.iconCreateFunction({getChildCount:function(){return 1},getAllChildMarkers:function(){return[e]}})}});L.MarkerClusterGroup.include({_mapBoundsInfinite:new L.LatLngBounds(new L.LatLng(-1/0,-1/0),new L.LatLng(1/0,1/0))}),L.MarkerClusterGroup.include({_noAnimation:{_animationStart:function(){},_animationZoomIn:function(e,t){this._topClusterLevel._recursivelyRemoveChildrenFromMap(this._currentShownBounds,Math.floor(this._map.getMinZoom()),e),this._topClusterLevel._recursivelyAddChildrenToMap(null,t,this._getExpandedVisibleBounds()),this.fire("animationend")},_animationZoomOut:function(e,t){this._topClusterLevel._recursivelyRemoveChildrenFromMap(this._currentShownBounds,Math.floor(this._map.getMinZoom()),e),this._topClusterLevel._recursivelyAddChildrenToMap(null,t,this._getExpandedVisibleBounds()),this.fire("animationend")},_animationAddLayer:function(e,t){this._animationAddLayerNonAnimated(e,t)}},_withAnimation:{_animationStart:function(){this._map._mapPane.className+=" leaflet-cluster-anim",this._inZoomAnimation++},_animationZoomIn:function(n,s){var o,a=this._getExpandedVisibleBounds(),h=this._featureGroup,e=Math.floor(this._map.getMinZoom());this._ignoreMove=!0,this._topClusterLevel._recursively(a,n,e,function(e){var t,i=e._latlng,r=e._markers;for(a.contains(i)||(i=null),e._isSingleParent()&&n+1===s?(h.removeLayer(e),e._recursivelyAddChildrenToMap(null,s,a)):(e.clusterHide(),e._recursivelyAddChildrenToMap(i,s,a)),o=r.length-1;0<=o;o--)t=r[o],a.contains(t._latlng)||h.removeLayer(t)}),this._forceLayout(),this._topClusterLevel._recursivelyBecomeVisible(a,s),h.eachLayer(function(e){e instanceof L.MarkerCluster||!e._icon||e.clusterShow()}),this._topClusterLevel._recursively(a,n,s,function(e){e._recursivelyRestoreChildPositions(s)}),this._ignoreMove=!1,this._enqueue(function(){this._topClusterLevel._recursively(a,n,e,function(e){h.removeLayer(e),e.clusterShow()}),this._animationEnd()})},_animationZoomOut:function(e,t){this._animationZoomOutSingle(this._topClusterLevel,e-1,t),this._topClusterLevel._recursivelyAddChildrenToMap(null,t,this._getExpandedVisibleBounds()),this._topClusterLevel._recursivelyRemoveChildrenFromMap(this._currentShownBounds,Math.floor(this._map.getMinZoom()),e,this._getExpandedVisibleBounds())},_animationAddLayer:function(e,t){var i=this,r=this._featureGroup;r.addLayer(e),t!==e&&(2<t._childCount?(t._updateIcon(),this._forceLayout(),this._animationStart(),e._setPos(this._map.latLngToLayerPoint(t.getLatLng())),e.clusterHide(),this._enqueue(function(){r.removeLayer(e),e.clusterShow(),i._animationEnd()})):(this._forceLayout(),i._animationStart(),i._animationZoomOutSingle(t,this._map.getMaxZoom(),this._zoom)))}},_animationZoomOutSingle:function(t,i,r){var n=this._getExpandedVisibleBounds(),s=Math.floor(this._map.getMinZoom());t._recursivelyAnimateChildrenInAndAddSelfToMap(n,s,i+1,r);var o=this;this._forceLayout(),t._recursivelyBecomeVisible(n,r),this._enqueue(function(){if(1===t._childCount){var e=t._markers[0];this._ignoreMove=!0,e.setLatLng(e.getLatLng()),this._ignoreMove=!1,e.clusterShow&&e.clusterShow()}else t._recursively(n,r,s,function(e){e._recursivelyRemoveChildrenFromMap(n,s,i+1)});o._animationEnd()})},_animationEnd:function(){this._map&&(this._map._mapPane.className=this._map._mapPane.className.replace(" leaflet-cluster-anim","")),this._inZoomAnimation--,this.fire("animationend")},_forceLayout:function(){L.Util.falseFn(document.body.offsetWidth)}}),L.markerClusterGroup=function(e){return new L.MarkerClusterGroup(e)};var i=L.MarkerCluster=L.Marker.extend({options:L.Icon.prototype.options,initialize:function(e,t,i,r){L.Marker.prototype.initialize.call(this,i?i._cLatLng||i.getLatLng():new L.LatLng(0,0),{icon:this,pane:e.options.clusterPane}),this._group=e,this._zoom=t,this._markers=[],this._childClusters=[],this._childCount=0,this._iconNeedsUpdate=!0,this._boundsNeedUpdate=!0,this._bounds=new L.LatLngBounds,i&&this._addChild(i),r&&this._addChild(r)},getAllChildMarkers:function(e,t){e=e||[];for(var i=this._childClusters.length-1;0<=i;i--)this._childClusters[i].getAllChildMarkers(e,t);for(var r=this._markers.length-1;0<=r;r--)t&&this._markers[r].__dragStart||e.push(this._markers[r]);return e},getChildCount:function(){return this._childCount},zoomToBounds:function(e){for(var t,i=this._childClusters.slice(),r=this._group._map,n=r.getBoundsZoom(this._bounds),s=this._zoom+1,o=r.getZoom();0<i.length&&s<n;){s++;var a=[];for(t=0;t<i.length;t++)a=a.concat(i[t]._childClusters);i=a}s<n?this._group._map.setView(this._latlng,s):n<=o?this._group._map.setView(this._latlng,o+1):this._group._map.fitBounds(this._bounds,e)},getBounds:function(){var e=new L.LatLngBounds;return e.extend(this._bounds),e},_updateIcon:function(){this._iconNeedsUpdate=!0,this._icon&&this.setIcon(this)},createIcon:function(){return this._iconNeedsUpdate&&(this._iconObj=this._group.options.iconCreateFunction(this),this._iconNeedsUpdate=!1),this._iconObj.createIcon()},createShadow:function(){return this._iconObj.createShadow()},_addChild:function(e,t){this._iconNeedsUpdate=!0,this._boundsNeedUpdate=!0,this._setClusterCenter(e),e instanceof L.MarkerCluster?(t||(this._childClusters.push(e),e.__parent=this),this._childCount+=e._childCount):(t||this._markers.push(e),this._childCount++),this.__parent&&this.__parent._addChild(e,!0)},_setClusterCenter:function(e){this._cLatLng||(this._cLatLng=e._cLatLng||e._latlng)},_resetBounds:function(){var e=this._bounds;e._southWest&&(e._southWest.lat=1/0,e._southWest.lng=1/0),e._northEast&&(e._northEast.lat=-1/0,e._northEast.lng=-1/0)},_recalculateBounds:function(){var e,t,i,r,n=this._markers,s=this._childClusters,o=0,a=0,h=this._childCount;if(0!==h){for(this._resetBounds(),e=0;e<n.length;e++)i=n[e]._latlng,this._bounds.extend(i),o+=i.lat,a+=i.lng;for(e=0;e<s.length;e++)(t=s[e])._boundsNeedUpdate&&t._recalculateBounds(),this._bounds.extend(t._bounds),i=t._wLatLng,r=t._childCount,o+=i.lat*r,a+=i.lng*r;this._latlng=this._wLatLng=new L.LatLng(o/h,a/h),this._boundsNeedUpdate=!1}},_addToMap:function(e){e&&(this._backupLatlng=this._latlng,this.setLatLng(e)),this._group._featureGroup.addLayer(this)},_recursivelyAnimateChildrenIn:function(e,n,t){this._recursively(e,this._group._map.getMinZoom(),t-1,function(e){var t,i,r=e._markers;for(t=r.length-1;0<=t;t--)(i=r[t])._icon&&(i._setPos(n),i.clusterHide())},function(e){var t,i,r=e._childClusters;for(t=r.length-1;0<=t;t--)(i=r[t])._icon&&(i._setPos(n),i.clusterHide())})},_recursivelyAnimateChildrenInAndAddSelfToMap:function(t,i,r,n){this._recursively(t,n,i,function(e){e._recursivelyAnimateChildrenIn(t,e._group._map.latLngToLayerPoint(e.getLatLng()).round(),r),e._isSingleParent()&&r-1===n?(e.clusterShow(),e._recursivelyRemoveChildrenFromMap(t,i,r)):e.clusterHide(),e._addToMap()})},_recursivelyBecomeVisible:function(e,t){this._recursively(e,this._group._map.getMinZoom(),t,null,function(e){e.clusterShow()})},_recursivelyAddChildrenToMap:function(r,n,s){this._recursively(s,this._group._map.getMinZoom()-1,n,function(e){if(n!==e._zoom)for(var t=e._markers.length-1;0<=t;t--){var i=e._markers[t];s.contains(i._latlng)&&(r&&(i._backupLatlng=i.getLatLng(),i.setLatLng(r),i.clusterHide&&i.clusterHide()),e._group._featureGroup.addLayer(i))}},function(e){e._addToMap(r)})},_recursivelyRestoreChildPositions:function(e){for(var t=this._markers.length-1;0<=t;t--){var i=this._markers[t];i._backupLatlng&&(i.setLatLng(i._backupLatlng),delete i._backupLatlng)}if(e-1===this._zoom)for(var r=this._childClusters.length-1;0<=r;r--)this._childClusters[r]._restorePosition();else for(var n=this._childClusters.length-1;0<=n;n--)this._childClusters[n]._recursivelyRestoreChildPositions(e)},_restorePosition:function(){this._backupLatlng&&(this.setLatLng(this._backupLatlng),delete this._backupLatlng)},_recursivelyRemoveChildrenFromMap:function(e,t,i,r){var n,s;this._recursively(e,t-1,i-1,function(e){for(s=e._markers.length-1;0<=s;s--)n=e._markers[s],r&&r.contains(n._latlng)||(e._group._featureGroup.removeLayer(n),n.clusterShow&&n.clusterShow())},function(e){for(s=e._childClusters.length-1;0<=s;s--)n=e._childClusters[s],r&&r.contains(n._latlng)||(e._group._featureGroup.removeLayer(n),n.clusterShow&&n.clusterShow())})},_recursively:function(e,t,i,r,n){var s,o,a=this._childClusters,h=this._zoom;if(t<=h&&(r&&r(this),n&&h===i&&n(this)),h<t||h<i)for(s=a.length-1;0<=s;s--)(o=a[s])._boundsNeedUpdate&&o._recalculateBounds(),e.intersects(o._bounds)&&o._recursively(e,t,i,r,n)},_isSingleParent:function(){return 0<this._childClusters.length&&this._childClusters[0]._childCount===this._childCount}});L.Marker.include({clusterHide:function(){var e=this.options.opacity;return this.setOpacity(0),this.options.opacity=e,this},clusterShow:function(){return this.setOpacity(this.options.opacity)}}),L.DistanceGrid=function(e){this._cellSize=e,this._sqCellSize=e*e,this._grid={},this._objectPoint={}},L.DistanceGrid.prototype={addObject:function(e,t){var i=this._getCoord(t.x),r=this._getCoord(t.y),n=this._grid,s=n[r]=n[r]||{},o=s[i]=s[i]||[],a=L.Util.stamp(e);this._objectPoint[a]=t,o.push(e)},updateObject:function(e,t){this.removeObject(e),this.addObject(e,t)},removeObject:function(e,t){var i,r,n=this._getCoord(t.x),s=this._getCoord(t.y),o=this._grid,a=o[s]=o[s]||{},h=a[n]=a[n]||[];for(delete this._objectPoint[L.Util.stamp(e)],i=0,r=h.length;i<r;i++)if(h[i]===e)return h.splice(i,1),1===r&&delete a[n],!0},eachObject:function(e,t){var i,r,n,s,o,a,h=this._grid;for(i in h)for(r in o=h[i])for(n=0,s=(a=o[r]).length;n<s;n++)e.call(t,a[n])&&(n--,s--)},getNearObject:function(e){var t,i,r,n,s,o,a,h,l=this._getCoord(e.x),u=this._getCoord(e.y),_=this._objectPoint,d=this._sqCellSize,p=null;for(t=u-1;t<=u+1;t++)if(n=this._grid[t])for(i=l-1;i<=l+1;i++)if(s=n[i])for(r=0,o=s.length;r<o;r++)a=s[r],((h=this._sqDist(_[L.Util.stamp(a)],e))<d||h<=d&&null===p)&&(d=h,p=a);return p},_getCoord:function(e){var t=Math.floor(e/this._cellSize);return isFinite(t)?t:e},_sqDist:function(e,t){var i=t.x-e.x,r=t.y-e.y;return i*i+r*r}},L.QuickHull={getDistant:function(e,t){var i=t[1].lat-t[0].lat;return(t[0].lng-t[1].lng)*(e.lat-t[0].lat)+i*(e.lng-t[0].lng)},findMostDistantPointFromBaseLine:function(e,t){var i,r,n,s=0,o=null,a=[];for(i=t.length-1;0<=i;i--)r=t[i],0<(n=this.getDistant(r,e))&&(a.push(r),s<n&&(s=n,o=r));return{maxPoint:o,newPoints:a}},buildConvexHull:function(e,t){var i=[],r=this.findMostDistantPointFromBaseLine(e,t);return r.maxPoint?i=(i=i.concat(this.buildConvexHull([e[0],r.maxPoint],r.newPoints))).concat(this.buildConvexHull([r.maxPoint,e[1]],r.newPoints)):[e[0]]},getConvexHull:function(e){var t,i=!1,r=!1,n=!1,s=!1,o=null,a=null,h=null,l=null,u=null,_=null;for(t=e.length-1;0<=t;t--){var d=e[t];(!1===i||d.lat>i)&&(i=(o=d).lat),(!1===r||d.lat<r)&&(r=(a=d).lat),(!1===n||d.lng>n)&&(n=(h=d).lng),(!1===s||d.lng<s)&&(s=(l=d).lng)}return u=r!==i?(_=a,o):(_=l,h),[].concat(this.buildConvexHull([_,u],e),this.buildConvexHull([u,_],e))}},L.MarkerCluster.include({getConvexHull:function(){var e,t,i=this.getAllChildMarkers(),r=[];for(t=i.length-1;0<=t;t--)e=i[t].getLatLng(),r.push(e);return L.QuickHull.getConvexHull(r)}}),L.MarkerCluster.include({_2PI:2*Math.PI,_circleFootSeparation:25,_circleStartAngle:0,_spiralFootSeparation:28,_spiralLengthStart:11,_spiralLengthFactor:5,_circleSpiralSwitchover:9,spiderfy:function(){if(this._group._spiderfied!==this&&!this._group._inZoomAnimation){var e,t=this.getAllChildMarkers(null,!0),i=this._group._map.latLngToLayerPoint(this._latlng);this._group._unspiderfy(),e=(this._group._spiderfied=this)._group.options.spiderfyShapePositions?this._group.options.spiderfyShapePositions(t.length,i):t.length>=this._circleSpiralSwitchover?this._generatePointsSpiral(t.length,i):(i.y+=10,this._generatePointsCircle(t.length,i)),this._animationSpiderfy(t,e)}},unspiderfy:function(e){this._group._inZoomAnimation||(this._animationUnspiderfy(e),this._group._spiderfied=null)},_generatePointsCircle:function(e,t){var i,r,n=this._group.options.spiderfyDistanceMultiplier*this._circleFootSeparation*(2+e)/this._2PI,s=this._2PI/e,o=[];for(n=Math.max(n,35),o.length=e,i=0;i<e;i++)r=this._circleStartAngle+i*s,o[i]=new L.Point(t.x+n*Math.cos(r),t.y+n*Math.sin(r))._round();return o},_generatePointsSpiral:function(e,t){var i,r=this._group.options.spiderfyDistanceMultiplier,n=r*this._spiralLengthStart,s=r*this._spiralFootSeparation,o=r*this._spiralLengthFactor*this._2PI,a=0,h=[];for(i=h.length=e;0<=i;i--)i<e&&(h[i]=new L.Point(t.x+n*Math.cos(a),t.y+n*Math.sin(a))._round()),n+=o/(a+=s/n+5e-4*i);return h},_noanimationUnspiderfy:function(){var e,t,i=this._group,r=i._map,n=i._featureGroup,s=this.getAllChildMarkers(null,!0);for(i._ignoreMove=!0,this.setOpacity(1),t=s.length-1;0<=t;t--)e=s[t],n.removeLayer(e),e._preSpiderfyLatlng&&(e.setLatLng(e._preSpiderfyLatlng),delete e._preSpiderfyLatlng),e.setZIndexOffset&&e.setZIndexOffset(0),e._spiderLeg&&(r.removeLayer(e._spiderLeg),delete e._spiderLeg);i.fire("unspiderfied",{cluster:this,markers:s}),i._ignoreMove=!1,i._spiderfied=null}}),L.MarkerClusterNonAnimated=L.MarkerCluster.extend({_animationSpiderfy:function(e,t){var i,r,n,s,o=this._group,a=o._map,h=o._featureGroup,l=this._group.options.spiderLegPolylineOptions;for(o._ignoreMove=!0,i=0;i<e.length;i++)s=a.layerPointToLatLng(t[i]),r=e[i],n=new L.Polyline([this._latlng,s],l),a.addLayer(n),r._spiderLeg=n,r._preSpiderfyLatlng=r._latlng,r.setLatLng(s),r.setZIndexOffset&&r.setZIndexOffset(1e6),h.addLayer(r);this.setOpacity(.3),o._ignoreMove=!1,o.fire("spiderfied",{cluster:this,markers:e})},_animationUnspiderfy:function(){this._noanimationUnspiderfy()}}),L.MarkerCluster.include({_animationSpiderfy:function(e,t){var i,r,n,s,o,a,h=this,l=this._group,u=l._map,_=l._featureGroup,d=this._latlng,p=u.latLngToLayerPoint(d),c=L.Path.SVG,f=L.extend({},this._group.options.spiderLegPolylineOptions),m=f.opacity;for(void 0===m&&(m=L.MarkerClusterGroup.prototype.options.spiderLegPolylineOptions.opacity),c?(f.opacity=0,f.className=(f.className||"")+" leaflet-cluster-spider-leg"):f.opacity=m,l._ignoreMove=!0,i=0;i<e.length;i++)r=e[i],a=u.layerPointToLatLng(t[i]),n=new L.Polyline([d,a],f),u.addLayer(n),r._spiderLeg=n,c&&(o=(s=n._path).getTotalLength()+.1,s.style.strokeDasharray=o,s.style.strokeDashoffset=o),r.setZIndexOffset&&r.setZIndexOffset(1e6),r.clusterHide&&r.clusterHide(),_.addLayer(r),r._setPos&&r._setPos(p);for(l._forceLayout(),l._animationStart(),i=e.length-1;0<=i;i--)a=u.layerPointToLatLng(t[i]),(r=e[i])._preSpiderfyLatlng=r._latlng,r.setLatLng(a),r.clusterShow&&r.clusterShow(),c&&((s=(n=r._spiderLeg)._path).style.strokeDashoffset=0,n.setStyle({opacity:m}));this.setOpacity(.3),l._ignoreMove=!1,setTimeout(function(){l._animationEnd(),l.fire("spiderfied",{cluster:h,markers:e})},200)},_animationUnspiderfy:function(e){var t,i,r,n,s,o,a=this,h=this._group,l=h._map,u=h._featureGroup,_=e?l._latLngToNewLayerPoint(this._latlng,e.zoom,e.center):l.latLngToLayerPoint(this._latlng),d=this.getAllChildMarkers(null,!0),p=L.Path.SVG;for(h._ignoreMove=!0,h._animationStart(),this.setOpacity(1),i=d.length-1;0<=i;i--)(t=d[i])._preSpiderfyLatlng&&(t.closePopup(),t.setLatLng(t._preSpiderfyLatlng),delete t._preSpiderfyLatlng,o=!0,t._setPos&&(t._setPos(_),o=!1),t.clusterHide&&(t.clusterHide(),o=!1),o&&u.removeLayer(t),p&&(s=(n=(r=t._spiderLeg)._path).getTotalLength()+.1,n.style.strokeDashoffset=s,r.setStyle({opacity:0})));h._ignoreMove=!1,setTimeout(function(){var e=0;for(i=d.length-1;0<=i;i--)(t=d[i])._spiderLeg&&e++;for(i=d.length-1;0<=i;i--)(t=d[i])._spiderLeg&&(t.clusterShow&&t.clusterShow(),t.setZIndexOffset&&t.setZIndexOffset(0),1<e&&u.removeLayer(t),l.removeLayer(t._spiderLeg),delete t._spiderLeg);h._animationEnd(),h.fire("unspiderfied",{cluster:a,markers:d})},200)}}),L.MarkerClusterGroup.include({_spiderfied:null,unspiderfy:function(){this._unspiderfy.apply(this,arguments)},_spiderfierOnAdd:function(){this._map.on("click",this._unspiderfyWrapper,this),this._map.options.zoomAnimation&&this._map.on("zoomstart",this._unspiderfyZoomStart,this),this._map.on("zoomend",this._noanimationUnspiderfy,this),L.Browser.touch||this._map.getRenderer(this)},_spiderfierOnRemove:function(){this._map.off("click",this._unspiderfyWrapper,this),this._map.off("zoomstart",this._unspiderfyZoomStart,this),this._map.off("zoomanim",this._unspiderfyZoomAnim,this),this._map.off("zoomend",this._noanimationUnspiderfy,this),this._noanimationUnspiderfy()},_unspiderfyZoomStart:function(){this._map&&this._map.on("zoomanim",this._unspiderfyZoomAnim,this)},_unspiderfyZoomAnim:function(e){L.DomUtil.hasClass(this._map._mapPane,"leaflet-touching")||(this._map.off("zoomanim",this._unspiderfyZoomAnim,this),this._unspiderfy(e))},_unspiderfyWrapper:function(){this._unspiderfy()},_unspiderfy:function(e){this._spiderfied&&this._spiderfied.unspiderfy(e)},_noanimationUnspiderfy:function(){this._spiderfied&&this._spiderfied._noanimationUnspiderfy()},_unspiderfyLayer:function(e){e._spiderLeg&&(this._featureGroup.removeLayer(e),e.clusterShow&&e.clusterShow(),e.setZIndexOffset&&e.setZIndexOffset(0),this._map.removeLayer(e._spiderLeg),delete e._spiderLeg)}}),L.MarkerClusterGroup.include({refreshClusters:function(e){return e?e instanceof L.MarkerClusterGroup?e=e._topClusterLevel.getAllChildMarkers():e instanceof L.LayerGroup?e=e._layers:e instanceof L.MarkerCluster?e=e.getAllChildMarkers():e instanceof L.Marker&&(e=[e]):e=this._topClusterLevel.getAllChildMarkers(),this._flagParentsIconsNeedUpdate(e),this._refreshClustersIcons(),this.options.singleMarkerMode&&this._refreshSingleMarkerModeMarkers(e),this},_flagParentsIconsNeedUpdate:function(e){var t,i;for(t in e)for(i=e[t].__parent;i;)i._iconNeedsUpdate=!0,i=i.__parent},_refreshSingleMarkerModeMarkers:function(e){var t,i;for(t in e)i=e[t],this.hasLayer(i)&&i.setIcon(this._overrideMarkerIcon(i))}}),L.Marker.include({refreshIconOptions:function(e,t){var i=this.options.icon;return L.setOptions(i,e),this.setIcon(i),t&&this.__parent&&this.__parent._group.refreshClusters(this),this}}),e.MarkerClusterGroup=t,e.MarkerCluster=i,Object.defineProperty(e,"__esModule",{value:!0})});
+//# sourceMappingURL=leaflet.markercluster.js.map
+</script>
+<script>
 var VENUES=[
   {id:1,name:"LA Memorial Coliseum",zone:"Exposition Park",sports:["Athletics","Opening & Closing Ceremony"],lat:34.0141,lng:-118.2879,type:"stadium"},
   {id:2,name:"Exposition Park Stadium (BMO)",zone:"Exposition Park",sports:["Flag Football","Lacrosse"],lat:34.0128,lng:-118.2848,type:"stadium"},
@@ -1497,16 +1648,6 @@ var ZONE_GROUPS=[
   {label:"Valley / Hollywood",color:"#d4721a",zones:["San Fernando Valley","Hollywood"]},
   {label:"Anaheim",color:"#b83279",zones:["Anaheim"]},
   {label:"Outer SoCal",color:"#64748b",zones:["Pomona","Arcadia","South El Monte","San Clemente","Perris","Temecula"]}
-];
-var ZONE_POLYS=[
-  {label:"Exposition Park",color:"#c0392b",coords:[[34.022,-118.300],[34.022,-118.270],[34.005,-118.270],[34.005,-118.300]]},
-  {label:"Downtown",color:"#c0392b",coords:[[34.060,-118.285],[34.060,-118.238],[34.028,-118.238],[34.028,-118.285]]},
-  {label:"Inglewood",color:"#6b46a0",coords:[[33.972,-118.365],[33.972,-118.318],[33.936,-118.318],[33.936,-118.365]]},
-  {label:"Carson",color:"#6b46a0",coords:[[33.880,-118.278],[33.880,-118.245],[33.850,-118.245],[33.850,-118.278]]},
-  {label:"Long Beach",color:"#2d6a6a",coords:[[33.778,-118.225],[33.778,-118.118],[33.738,-118.118],[33.738,-118.225]]},
-  {label:"Pasadena",color:"#3a7d44",coords:[[34.178,-118.188],[34.178,-118.148],[34.146,-118.148],[34.146,-118.188]]},
-  {label:"Valley",color:"#d4721a",coords:[[34.192,-118.515],[34.192,-118.455],[34.152,-118.455],[34.152,-118.515]]},
-  {label:"Westwood",color:"#4a9090",coords:[[34.088,-118.468],[34.088,-118.425],[34.052,-118.425],[34.052,-118.468]]}
 ];
 var METRO=[
   {name:"A Line (Blue) – Downtown to Long Beach",color:"#2d6a6a",w:4,dash:"10,5",coords:[[34.043,-118.267],[34.020,-118.270],[33.985,-118.261],[33.863,-118.192],[33.763,-118.192]]},
@@ -2224,6 +2365,10 @@ var TICO={stadium:"\u{1F3DF}",arena:"\u{1F3DB}",aquatics:"\u{1F3CA}",outdoor:"\u
 var activeGroup=null,selId=null,mks={};
 var zLG,tLG,vLG,mLG,lyrOn={zones:true,villages:true,transport:true};
 
+// Honour OS-level reduced-motion: swap animated camera moves for instant ones
+var RM=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function goTo(ll,zoom,dur){if(RM)map.setView(ll,zoom);else map.flyTo(ll,zoom,{duration:dur||0.8});}
+
 var map=L.map('map',{center:[34.02,-118.32],zoom:10,zoomControl:true});
 var tileLight = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{
   attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>',
@@ -2240,21 +2385,64 @@ var tileVoyager = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voy
 var currentStyle='light';
 tileLight.addTo(map);
 
+// Zone boundaries are derived from the venue data itself: a padded convex
+// hull per zone (3+ venues), a padded box (2), or a circle (1). They stay
+// correct automatically when venues are added or moved.
+function convexHull(pts){
+  if(pts.length<3)return pts.slice();
+  var p=pts.slice().sort(function(a,b){return a[1]-b[1]||a[0]-b[0];});
+  function cross(o,a,b){return (a[1]-o[1])*(b[0]-o[0])-(a[0]-o[0])*(b[1]-o[1]);}
+  var lower=[],upper=[],i;
+  for(i=0;i<p.length;i++){
+    while(lower.length>=2&&cross(lower[lower.length-2],lower[lower.length-1],p[i])<=0)lower.pop();
+    lower.push(p[i]);
+  }
+  for(i=p.length-1;i>=0;i--){
+    while(upper.length>=2&&cross(upper[upper.length-2],upper[upper.length-1],p[i])<=0)upper.pop();
+    upper.push(p[i]);
+  }
+  lower.pop();upper.pop();
+  return lower.concat(upper);
+}
+function expandPoly(pts){
+  var cy=0,cx=0;
+  pts.forEach(function(pt){cy+=pt[0];cx+=pt[1];});
+  cy/=pts.length;cx/=pts.length;
+  return pts.map(function(pt){
+    var dy=pt[0]-cy,dx=pt[1]-cx;
+    var len=Math.sqrt(dy*dy+dx*dx)||1;
+    var padAbs=0.004;                       // ~400m absolute padding
+    return [pt[0]+dy*0.25+dy/len*padAbs, pt[1]+dx*0.25+dx/len*padAbs];
+  });
+}
 zLG=L.layerGroup().addTo(map);
-ZONE_POLYS.forEach(function(z){
-  L.polygon(z.coords,{color:z.color,weight:2,opacity:0.7,fillColor:z.color,fillOpacity:0.1,dashArray:"6,4"})
-   .bindTooltip('<b style="font-family:sans-serif;color:'+z.color+'">'+z.label+' Zone</b>',{sticky:true})
-   .addTo(zLG);
-});
+(function(){
+  var byZone={};
+  VENUES.forEach(function(v){(byZone[v.zone]=byZone[v.zone]||[]).push([v.lat,v.lng]);});
+  Object.keys(byZone).forEach(function(zone){
+    var pts=byZone[zone],color=ZC[zone]||'#64748b';
+    var tip='<b style="font-family:sans-serif;color:'+color+'">'+zone+' Zone · '+pts.length+' venue'+(pts.length>1?'s':'')+'</b>';
+    var style={color:color,weight:2,opacity:0.7,fillColor:color,fillOpacity:0.08,dashArray:"6,4"};
+    if(pts.length>=3){
+      L.polygon(expandPoly(convexHull(pts)),style).bindTooltip(tip,{sticky:true}).addTo(zLG);
+    }else if(pts.length===2){
+      var minLat=Math.min(pts[0][0],pts[1][0])-0.008,maxLat=Math.max(pts[0][0],pts[1][0])+0.008;
+      var minLng=Math.min(pts[0][1],pts[1][1])-0.008,maxLng=Math.max(pts[0][1],pts[1][1])+0.008;
+      L.rectangle([[minLat,minLng],[maxLat,maxLng]],style).bindTooltip(tip,{sticky:true}).addTo(zLG);
+    }else{
+      L.circle(pts[0],Object.assign({radius:1400},style)).bindTooltip(tip,{sticky:true}).addTo(zLG);
+    }
+  });
+})();
 
 tLG=L.layerGroup().addTo(map);
 METRO.forEach(function(r){
-  L.polyline(r.coords,{color:r.color,weight:r.w,opacity:0.85,dashArray:r.dash})
+  L.polyline(r.coords,{color:r.color,weight:r.w,opacity:0.85,dashArray:r.dash,className:'flow-line'})
    .bindTooltip('<span style="font-size:11px;font-weight:600">'+r.name+'</span>',{sticky:true})
    .addTo(tLG);
 });
 SHUTTLES.forEach(function(r){
-  L.polyline(r.coords,{color:"#e8a827",weight:3,opacity:0.9,dashArray:"6,7"})
+  L.polyline(r.coords,{color:"#e8a827",weight:3,opacity:0.9,dashArray:"6,7",className:'flow-line'})
    .bindTooltip('<span style="font-size:11px;font-weight:600">'+r.name+'</span>',{sticky:true})
    .addTo(tLG);
 });
@@ -2280,7 +2468,7 @@ AOC_SITES.forEach(function(site){
       ';border:3px solid #fff;display:flex;align-items:center;justify-content:center;'+
       'box-shadow:0 2px 10px rgba(0,0,0,0.25);flex-direction:column;cursor:pointer">'+
       '<div style="font-size:'+(sz>40?13:11)+'px;font-weight:900;color:#fff;line-height:1">'+site.total+'</div>'+
-      '<div style="font-size:7px;color:rgba(255,255,255,0.85);line-height:1;letter-spacing:0.5px">PPL</div>'+
+      '<div style="font-size:10px;color:rgba(255,255,255,0.85);line-height:1;letter-spacing:0.5px">PPL</div>'+
       '</div></div>',
     className:'',iconSize:[sz,sz],iconAnchor:[sz/2,sz/2],popupAnchor:[0,-(sz/2+4)]
   });
@@ -2294,19 +2482,19 @@ AOC_SITES.forEach(function(site){
     '<div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:6px;margin:10px 0 8px;text-align:center">'+
       '<div style="background:#f7f4f0;border-radius:6px;padding:6px 4px">'+
         '<div style="font-size:18px;font-weight:800;color:#2d3748">'+site.total+'</div>'+
-        '<div style="font-size:8px;color:#a0aec0;text-transform:uppercase;letter-spacing:0.8px">Total</div>'+
+        '<div style="font-size:10px;color:#a0aec0;text-transform:uppercase;letter-spacing:0.8px">Total</div>'+
       '</div>'+
       '<div style="background:#2d6a6a18;border-radius:6px;padding:6px 4px">'+
         '<div style="font-size:18px;font-weight:800;color:#2d6a6a">'+(site.athletes||'—')+'</div>'+
-        '<div style="font-size:8px;color:#a0aec0;text-transform:uppercase;letter-spacing:0.8px">Athletes</div>'+
+        '<div style="font-size:10px;color:#a0aec0;text-transform:uppercase;letter-spacing:0.8px">Athletes</div>'+
       '</div>'+
       '<div style="background:#d4721a18;border-radius:6px;padding:6px 4px">'+
         '<div style="font-size:18px;font-weight:800;color:#d4721a">'+(site.officials||'—')+'</div>'+
-        '<div style="font-size:8px;color:#a0aec0;text-transform:uppercase;letter-spacing:0.8px">Officials</div>'+
+        '<div style="font-size:10px;color:#a0aec0;text-transform:uppercase;letter-spacing:0.8px">Officials</div>'+
       '</div>'+
       '<div style="background:#6b46a018;border-radius:6px;padding:6px 4px">'+
         '<div style="font-size:18px;font-weight:800;color:#6b46a0">'+(site.tbt||'—')+'</div>'+
-        '<div style="font-size:8px;color:#a0aec0;text-transform:uppercase;letter-spacing:0.8px">TBT</div>'+
+        '<div style="font-size:10px;color:#a0aec0;text-transform:uppercase;letter-spacing:0.8px">TBT</div>'+
       '</div>'+
     '</div>'+
     // Bar chart
@@ -2315,7 +2503,7 @@ AOC_SITES.forEach(function(site){
       '<div style="width:'+pct_off+'%;background:#d4721a"></div>'+
       '<div style="width:'+pct_tbt+'%;background:#6b46a0"></div>'+
     '</div>'+
-    '<div style="display:flex;gap:8px;font-size:9px;color:#718096;margin-bottom:6px">'+
+    '<div style="display:flex;gap:8px;font-size:10px;color:#718096;margin-bottom:6px">'+
       '<span style="display:flex;align-items:center;gap:3px"><span style="width:7px;height:7px;border-radius:50%;background:#2d6a6a;display:inline-block"></span>Athletes '+pct_ath+'%</span>'+
       '<span style="display:flex;align-items:center;gap:3px"><span style="width:7px;height:7px;border-radius:50%;background:#d4721a;display:inline-block"></span>Officials '+pct_off+'%</span>'+
       '<span style="display:flex;align-items:center;gap:3px"><span style="width:7px;height:7px;border-radius:50%;background:#6b46a0;display:inline-block"></span>TBT '+pct_tbt+'%</span>'+
@@ -2327,27 +2515,22 @@ AOC_SITES.forEach(function(site){
    .addTo(aocLG);
 });
 
-mLG=L.layerGroup().addTo(map);
-VENUES.forEach(function(v){
-  var c=ZC[v.zone]||"#64748b";
-  var m=L.marker([v.lat,v.lng],{icon:mkIcon(v,false)});
-  var sports=v.sports.map(function(s){return "<div>\u00B7 "+s+"</div>";}).join("");
-  var sch=SCHEDULE[v.id];
-  var schHtml="";
-  if(sch){
-    schHtml+='<div style="border-top:1px solid #e2ddd8;margin:8px 0 6px;padding-top:4px">';
-    schHtml+='<div style="font-size:9px;font-weight:700;letter-spacing:1.4px;color:#a0aec0;text-transform:uppercase;margin-bottom:5px">Competition Schedule</div>';
-    schHtml+='<div style="font-size:10px;font-weight:600;color:'+c+';margin-bottom:5px">'+sch.dates+' (Pacific Time)</div>';
-    var maxS=Math.min(sch.sessions.length,4);
-    for(var si=0;si<maxS;si++){
-      var sess=sch.sessions[si];
-      schHtml+='<div style="margin-bottom:4px"><div style="font-size:10px;font-weight:600;color:#2d3748">'+sess.date+'</div><div style="font-size:10px;color:#718096">'+sess.events+'</div></div>';
-    }
-    if(sch.sessions.length>4){schHtml+='<div style="font-size:10px;color:#a0aec0;font-style:italic">+'+( sch.sessions.length-4)+' more sessions</div>';}
-    if(sch.note){schHtml+='<div style="font-size:10px;color:#a0aec0;font-style:italic;margin-top:4px">'+sch.note+'</div>';}
-    schHtml+="</div>";
+// Venue pins live in a cluster group so the dense Downtown / Long Beach
+// stacks collapse at low zoom; clustering disengages from zoom 13 up.
+mLG=L.markerClusterGroup({
+  maxClusterRadius:44,
+  disableClusteringAtZoom:13,
+  spiderfyOnMaxZoom:true,
+  showCoverageOnHover:false,
+  animate:!RM,
+  iconCreateFunction:function(cluster){
+    return L.divIcon({html:'<div class="vcluster">'+cluster.getChildCount()+'</div>',className:'',iconSize:[34,34],iconAnchor:[17,17]});
   }
-  m.bindPopup('<div class="pu"><div class="put" style="color:'+c+'">'+TLAB[v.type]+'</div><div class="pun">'+v.name+'</div><div class="putg"><span class="ptg" style="background:'+c+'20;color:'+c+'">'+v.zone+'</span></div><div class="pus">'+sports+'</div>'+schHtml+'</div>',{maxWidth:320});
+}).addTo(map);
+VENUES.forEach(function(v){
+  var m=L.marker([v.lat,v.lng],{icon:mkIcon(v,false)});
+  // Popup content is bound lazily later (buildVenuePopup) so favourite
+  // state and schedule context are always current when it opens.
   m.on('click',function(){openVenueCard(v);selVenue(v.id);});
   m.addTo(mLG);
   mks[v.id]=m;
@@ -2356,37 +2539,60 @@ VENUES.forEach(function(v){
 var leg=L.control({position:'bottomright'});
 leg.onAdd=function(){
   var d=L.DomUtil.create('div');
-  d.style.cssText='background:#fff;border:1px solid #e2ddd8;border-radius:8px;padding:10px 13px;font-family:sans-serif;font-size:11px;box-shadow:0 2px 10px rgba(0,0,0,.1);min-width:155px;margin-bottom:32px';
-  var h='<div style="font-size:9px;font-weight:700;letter-spacing:1.5px;color:#a0aec0;text-transform:uppercase;margin-bottom:8px">Legend</div>';
-  ZONE_GROUPS.forEach(function(g){h+='<div style="display:flex;align-items:center;gap:6px;margin-bottom:4px"><div style="width:9px;height:9px;border-radius:50%;background:'+g.color+'"></div><span>'+g.label+'</span></div>';});
-  h+='<div style="border-top:1px solid #e2ddd8;margin:7px 0"></div>';
-  h+='<div style="display:flex;align-items:center;gap:6px;margin-bottom:4px"><div style="width:9px;height:9px;border-radius:50%;background:#e8a827"></div><span>Athlete Village</span></div>';
-  h+='<div style="display:flex;align-items:center;gap:6px;margin-bottom:4px"><div style="width:22px;height:3px;background:#e8a827"></div><span>Olympic Shuttle</span></div>';
-  h+='<div style="display:flex;align-items:center;gap:6px;margin-bottom:4px"><div style="width:22px;height:3px;background:#c0392b"></div><span>Metro Rail</span></div>';
-  d.innerHTML=h;
+  d.id='map-legend';
+  if(window.innerWidth<=900)d.classList.add('collapsed');   // small screens: collapsed by default
+  d.innerHTML='<div id="map-legend-hdr" role="button" tabindex="0" aria-label="Toggle legend"><span>Legend</span><span id="map-legend-caret">▾</span></div><div id="map-legend-body"></div>';
+  L.DomEvent.disableClickPropagation(d);
+  d.querySelector('#map-legend-hdr').addEventListener('click',function(){
+    d.classList.toggle('collapsed');
+    document.getElementById('map-legend-caret').textContent=d.classList.contains('collapsed')?'▸':'▾';
+  });
   return d;
 };
 leg.addTo(map);
+function updateLegend(){
+  var body=document.getElementById('map-legend-body');
+  if(!body)return;
+  var h='';
+  ZONE_GROUPS.forEach(function(g){
+    var on=g.label===activeGroup;
+    h+='<div class="lg-row'+(on?' active':'')+'" data-grp="'+g.label+'" role="button" tabindex="0" title="Click to filter to '+g.label+'"><div style="width:10px;height:10px;border-radius:50%;background:'+g.color+'"></div><span'+(on?' style="color:'+g.color+'"':'')+'>'+g.label+'</span></div>';
+  });
+  h+='<div style="border-top:1px solid #e2ddd8;margin:7px 0"></div>';
+  h+='<div style="display:flex;align-items:center;gap:6px;margin-bottom:4px"><div style="width:10px;height:10px;border-radius:50%;background:#e8a827"></div><span>Athlete Village</span></div>';
+  h+='<div style="display:flex;align-items:center;gap:6px;margin-bottom:4px"><div style="width:22px;height:3px;background:#e8a827"></div><span>Olympic Shuttle</span></div>';
+  h+='<div style="display:flex;align-items:center;gap:6px;margin-bottom:4px"><div style="width:22px;height:3px;background:#c0392b"></div><span>Metro Rail</span></div>';
+  body.innerHTML=h;
+  body.querySelectorAll('.lg-row').forEach(function(r){
+    r.onclick=function(){var g=r.dataset.grp;setGrp(g===activeGroup?null:g);};
+    r.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();r.onclick();}};
+  });
+}
+updateLegend();
 
 function mkIcon(v,sel){
   var c=ZC[v.zone]||"#64748b";
   var s=sel?30:26;
-  var fs=sel?10:9;
+  var pad=sel?5:0;           // canvas padding so the halo ring isn't clipped
+  var cs=s+pad*2;            // full canvas size
+  var mid=cs/2;
+  var fs=sel?11:10;
   var fill=sel?c:"#fff";
-  var stroke=sel?"none":c;
   var tc=sel?"#fff":c;
   var sw=sel?0:2;
-  var ring=sel?'<circle cx="'+(s/2)+'" cy="'+(s/2)+'" r="'+(s/2+3)+'" fill="none" stroke="'+c+'" stroke-width="1.5" opacity="0.35"/>':"";
-  var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+s+'" height="'+s+'" viewBox="0 0 '+s+' '+s+'">'+ring+'<circle cx="'+(s/2)+'" cy="'+(s/2)+'" r="'+(s/2-2)+'" fill="'+fill+'" stroke="'+c+'" stroke-width="'+sw+'"/><text x="'+(s/2)+'" y="'+(s/2+0.5)+'" text-anchor="middle" dominant-baseline="middle" fill="'+tc+'" font-size="'+fs+'" font-weight="700" font-family="Arial,sans-serif">'+v.id+'</text></svg>';
-  return L.divIcon({html:svg,className:'',iconSize:[s,s],iconAnchor:[s/2,s/2],popupAnchor:[0,-(s/2+4)]});
+  var ring=sel?'<circle cx="'+mid+'" cy="'+mid+'" r="'+(s/2+3)+'" fill="none" stroke="'+c+'" stroke-width="1.5" opacity="0.35"/>':"";
+  var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+cs+'" height="'+cs+'" viewBox="0 0 '+cs+' '+cs+'">'+ring+'<circle cx="'+mid+'" cy="'+mid+'" r="'+(s/2-2)+'" fill="'+fill+'" stroke="'+c+'" stroke-width="'+sw+'"/><text x="'+mid+'" y="'+(mid+0.5)+'" text-anchor="middle" dominant-baseline="middle" fill="'+tc+'" font-size="'+fs+'" font-weight="700" font-family="Arial,sans-serif">'+v.id+'</text></svg>';
+  return L.divIcon({html:svg,className:'',iconSize:[cs,cs],iconAnchor:[mid,mid],popupAnchor:[0,-(mid+4)]});
 }
 
 function togLyr(name){
   lyrOn[name]=!lyrOn[name];
   var t=document.getElementById('tg-'+name);
   t.className='tgl '+(lyrOn[name]?'on':'off');
+  if(t.parentElement)t.parentElement.setAttribute('aria-checked',lyrOn[name]?'true':'false');
   var lg={zones:zLG,villages:vLG,transport:tLG,accommodation:aocLG}[name];
   if(lyrOn[name])map.addLayer(lg); else map.removeLayer(lg);
+  if(typeof updateURLState==='function')updateURLState();
 }
 
 function selVenue(id){
@@ -2396,7 +2602,7 @@ function selVenue(id){
   var v=VENUES.find(function(v){return v.id===id;});
   if(!v)return;
   mks[id].setIcon(mkIcon(v,true));
-  map.flyTo([v.lat,v.lng],Math.max(map.getZoom(),13),{duration:0.8});
+  goTo([v.lat,v.lng],Math.max(map.getZoom(),13),0.8);
   var c=ZC[v.zone]||"#64748b";
   document.getElementById('snm').textContent=v.name;
   var zt=document.getElementById('sztg');
@@ -2405,7 +2611,7 @@ function selVenue(id){
   var sideSchHtml='';
   if(schData){
     sideSchHtml+='<div style="border-top:1px solid #e2ddd8;margin:8px 0 4px;padding-top:6px">';
-    sideSchHtml+='<div style="font-size:9px;font-weight:700;letter-spacing:1.4px;color:#a0aec0;text-transform:uppercase;margin-bottom:5px">Schedule</div>';
+    sideSchHtml+='<div style="font-size:10px;font-weight:700;letter-spacing:1.4px;color:#a0aec0;text-transform:uppercase;margin-bottom:5px">Schedule</div>';
     sideSchHtml+='<div style="font-size:10px;font-weight:600;color:'+c+';margin-bottom:4px">'+schData.dates+'</div>';
     var ms2=Math.min(schData.sessions.length,3);
     for(var si2=0;si2<ms2;si2++){
@@ -2443,10 +2649,17 @@ function setGrp(g){
   activeGroup=g;
   document.getElementById('zf').innerHTML='';
   buildZF();
-  doFilter();
+  doFilter(true);
+  if(typeof updateLegend==='function')updateLegend();
+  if(typeof updateURLState==='function')updateURLState();
 }
 
-function doFilter(){
+var _srchT=null;
+function onSearchInput(){
+  clearTimeout(_srchT);
+  _srchT=setTimeout(function(){doFilter(false);},250);
+}
+function doFilter(refit){
   var s=document.getElementById('srch').value.toLowerCase();
   var filtered=VENUES.filter(function(v){
     var ms=!s||v.name.toLowerCase().indexOf(s)>=0||v.sports.some(function(sp){return sp.toLowerCase().indexOf(s)>=0;})||v.zone.toLowerCase().indexOf(s)>=0;
@@ -2456,22 +2669,24 @@ function doFilter(){
   });
   VENUES.forEach(function(v){
     var show=filtered.some(function(f){return f.id===v.id;});
-    var has=map.hasLayer(mks[v.id]);
-    if(show&&!has)map.addLayer(mks[v.id]);
-    else if(!show&&has)map.removeLayer(mks[v.id]);
+    var has=mLG.hasLayer(mks[v.id]);
+    if(show&&!has)mLG.addLayer(mks[v.id]);
+    else if(!show&&has)mLG.removeLayer(mks[v.id]);
   });
   buildVL(filtered);
   document.getElementById('vc').textContent=filtered.length;
   document.getElementById('sbc').textContent=filtered.length+' / '+VENUES.length+' venues';
-  // Fit map to filtered venues
-  if(filtered.length>0&&filtered.length<VENUES.length){
-    var lats=filtered.map(function(v){return v.lat;});
-    var lngs=filtered.map(function(v){return v.lng;});
-    var minLat=Math.min.apply(null,lats),maxLat=Math.max.apply(null,lats);
-    var minLng=Math.min.apply(null,lngs),maxLng=Math.max.apply(null,lngs);
-    map.fitBounds([[minLat-0.02,minLng-0.02],[maxLat+0.02,maxLng+0.02]],{maxZoom:14,animate:true,duration:0.6});
-  } else if(filtered.length===VENUES.length){
-    map.setView([34.02,-118.20],10,{animate:true});
+  // Refit only on explicit filter actions (zone chips), not keystrokes
+  if(refit===true){
+    if(filtered.length>0&&filtered.length<VENUES.length){
+      var lats=filtered.map(function(v){return v.lat;});
+      var lngs=filtered.map(function(v){return v.lng;});
+      var minLat=Math.min.apply(null,lats),maxLat=Math.max.apply(null,lats);
+      var minLng=Math.min.apply(null,lngs),maxLng=Math.max.apply(null,lngs);
+      map.fitBounds([[minLat-0.02,minLng-0.02],[maxLat+0.02,maxLng+0.02]],{maxZoom:14,animate:!RM,duration:0.6});
+    } else if(filtered.length===VENUES.length){
+      map.setView([34.02,-118.20],10,{animate:!RM});
+    }
   }
 }
 
@@ -2511,23 +2726,23 @@ function buildTL(){
   var sb2=document.getElementById('sb');
   var card=document.createElement('div');
   card.style.cssText='margin:8px 12px 4px;background:#f0ede8;border-radius:8px;padding:10px 11px;border-left:3px solid #2d4a5a';
-  card.innerHTML='<div style="font-size:9px;font-weight:700;letter-spacing:1.5px;color:#a0aec0;text-transform:uppercase;margin-bottom:7px">AOC Delegation</div>'+
+  card.innerHTML='<div style="font-size:10px;font-weight:700;letter-spacing:1.5px;color:#a0aec0;text-transform:uppercase;margin-bottom:7px">AOC Delegation</div>'+
     '<div style="display:grid;grid-template-columns:1fr 1fr;gap:5px">'+
       '<div style="text-align:center;background:#fff;border-radius:5px;padding:5px 2px">'+
         '<div style="font-size:16px;font-weight:800;color:#2d4a5a">'+AOC_TOTAL.total+'</div>'+
-        '<div style="font-size:8px;color:#a0aec0;text-transform:uppercase">Total</div>'+
+        '<div style="font-size:10px;color:#a0aec0;text-transform:uppercase">Total</div>'+
       '</div>'+
       '<div style="text-align:center;background:#2d6a6a18;border-radius:5px;padding:5px 2px">'+
         '<div style="font-size:16px;font-weight:800;color:#2d6a6a">'+AOC_TOTAL.athletes+'</div>'+
-        '<div style="font-size:8px;color:#a0aec0;text-transform:uppercase">Athletes</div>'+
+        '<div style="font-size:10px;color:#a0aec0;text-transform:uppercase">Athletes</div>'+
       '</div>'+
       '<div style="text-align:center;background:#d4721a18;border-radius:5px;padding:5px 2px">'+
         '<div style="font-size:16px;font-weight:800;color:#d4721a">'+AOC_TOTAL.officials+'</div>'+
-        '<div style="font-size:8px;color:#a0aec0;text-transform:uppercase">Officials</div>'+
+        '<div style="font-size:10px;color:#a0aec0;text-transform:uppercase">Officials</div>'+
       '</div>'+
       '<div style="text-align:center;background:#6b46a018;border-radius:5px;padding:5px 2px">'+
         '<div style="font-size:16px;font-weight:800;color:#6b46a0">'+AOC_TOTAL.tbt+'</div>'+
-        '<div style="font-size:8px;color:#a0aec0;text-transform:uppercase">TBT</div>'+
+        '<div style="font-size:10px;color:#a0aec0;text-transform:uppercase">TBT</div>'+
       '</div>'+
     '</div>';
   sb2.appendChild(card);
@@ -2547,6 +2762,10 @@ function buildVL(venues){
     d.onmouseenter=function(){if(!this.classList.contains('sel'))this.style.background='#f7f4f0';};
     d.onmouseleave=function(){if(!this.classList.contains('sel'))this.style.background='transparent';};
     d.onclick=function(){selVenue(v.id);openVenueCard(v);};
+    d.tabIndex=0;
+    d.setAttribute('role','button');
+    d.setAttribute('aria-label',v.name+', '+v.zone);
+    d.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();d.onclick();}};
     el.appendChild(d);
   });
 }
@@ -2572,6 +2791,7 @@ function setMapStyle(style){
   });
   document.querySelectorAll('.style-btn').forEach(function(b){b.classList.remove('active');});
   document.getElementById('btn-'+style).classList.add('active');
+  if(typeof updateURLState==='function')updateURLState();
 }
 
 
@@ -2584,6 +2804,10 @@ var routePanelOpen=false;
 var pickingStop=-1;     // index of stop being picked by map click
 
 var STOP_COLORS=['#c0392b','#2d6a6a','#d4721a','#6b46a0','#3a7d44','#b83279'];
+// Public OSRM demo server: fine for planning previews, rate-limited and
+// unsupported for production. Set window.LA28_CONFIG={routingBase:'…'} to
+// use a keyed provider or self-hosted OSRM without touching this code.
+var ROUTING_BASE=(window.LA28_CONFIG&&window.LA28_CONFIG.routingBase)||'https://router.project-osrm.org';
 
 function toggleRoutePanel(){
   routePanelOpen=!routePanelOpen;
@@ -2689,21 +2913,21 @@ function filterStopDrop(i,val){
     var c=ZC[v.zone]||'#64748b';
     var item=document.createElement('div');
     item.className='dd-item';
-    item.innerHTML='<div class="dd-dot" style="background:'+c+'"></div><div><div style="font-weight:600">'+v.name+'</div><div style="font-size:9px;color:#a0aec0">'+v.zone+'</div></div>';
+    item.innerHTML='<div class="dd-dot" style="background:'+c+'"></div><div><div style="font-weight:600">'+v.name+'</div><div style="font-size:10px;color:#a0aec0">'+v.zone+'</div></div>';
     item.onmousedown=function(){selectStop(i,{id:v.id,name:v.name,lat:v.lat,lng:v.lng,color:c});};
     drop.appendChild(item);
   });
   vmatches.forEach(function(v){
     var item=document.createElement('div');
     item.className='dd-item';
-    item.innerHTML='<div class="dd-dot" style="background:'+v.color+'"></div><div><div style="font-weight:600">'+v.name+'</div><div style="font-size:9px;color:#a0aec0">'+v.sub+'</div></div>';
-    item.onmousedown=function(){selectStop(i,{id:'v'+v.id,name:v.name,lat:v.lat,lng:v.lng,color:v.color});};
+    item.innerHTML='<div class="dd-dot" style="background:'+v.color+'"></div><div><div style="font-weight:600">'+v.name+'</div><div style="font-size:10px;color:#a0aec0">'+v.sub+'</div></div>';
+    item.onmousedown=function(){selectStop(i,{id:v.id,name:v.name,lat:v.lat,lng:v.lng,color:v.color});};
     drop.appendChild(item);
   });
   amatches.forEach(function(v){
     var item=document.createElement('div');
     item.className='dd-item';
-    item.innerHTML='<div class="dd-dot" style="background:'+v.color+'"></div><div><div style="font-weight:600">🏨 '+v.name+'</div><div style="font-size:9px;color:#a0aec0">'+v.sub+' · '+v.total+' ppl</div></div>';
+    item.innerHTML='<div class="dd-dot" style="background:'+v.color+'"></div><div><div style="font-weight:600">🏨 '+v.name+'</div><div style="font-size:10px;color:#a0aec0">'+v.sub+' · '+v.total+' ppl</div></div>';
     item.onmousedown=function(){selectStop(i,{id:v.id,name:v.name,lat:v.lat,lng:v.lng,color:v.color});};
     drop.appendChild(item);
   });
@@ -2780,7 +3004,7 @@ function calcRoute(){
   // Build OSRM URL
   var coords=filled.map(function(s){return s.lng+','+s.lat;}).join(';');
   var osrmMode=routeMode==='cycling'?'bike':routeMode==='walking'?'foot':'driving';
-  var url='https://router.project-osrm.org/route/v1/'+osrmMode+'/'+coords+'?overview=full&geometries=geojson&steps=false';
+  var url=ROUTING_BASE+'/route/v1/'+osrmMode+'/'+coords+'?overview=full&geometries=geojson&steps=false';
 
   fetch(url)
     .then(function(r){return r.json();})
@@ -2854,7 +3078,7 @@ function showRouteResults(route,stops){
 
   // Per-leg breakdown
   if(route.legs&&route.legs.length>1){
-    html+='<div style="margin-top:8px;font-size:9px;font-weight:700;letter-spacing:1.4px;color:#a0aec0;text-transform:uppercase;margin-bottom:4px">Leg breakdown</div>';
+    html+='<div style="margin-top:8px;font-size:10px;font-weight:700;letter-spacing:1.4px;color:#a0aec0;text-transform:uppercase;margin-bottom:4px">Leg breakdown</div>';
     route.legs.forEach(function(leg,i){
       var legDist=leg.distance>=1000?Math.round(leg.distance/100)/10+' km':Math.round(leg.distance)+' m';
       var legMins=Math.round(leg.duration/60);
@@ -2873,7 +3097,7 @@ function showRouteResults(route,stops){
   // Also show alternate mode estimate
   if(routeMode==='driving'){
     var transitEst=Math.round(durMins*1.6);
-    html+='<div class="aest-note" style="margin-top:8px;font-size:10px;color:#718096">🚇 Metro/transit est. ~'+transitEst+' min · 🚶 Walk est. ~'+Math.round(totalDist/80)+' min</div>';
+    html+='<div class="aest-note" style="margin-top:8px;font-size:10px;color:#718096">🚇 Transit rough guide ~'+transitEst+' min (1.6× drive heuristic — verify with Metro trip planner) · 🚶 Walk ~'+Math.round(totalDist/80)+' min</div>';
   }
 
   html+='</div>';
@@ -2930,11 +3154,13 @@ togLyr=function(name){
     lyrOn[name]=!lyrOn[name];
     var t=document.getElementById('tg-'+name);
     if(t)t.className='tgl '+(lyrOn[name]?'on':'off');
+    if(t&&t.parentElement)t.parentElement.setAttribute('aria-checked',lyrOn[name]?'true':'false');
     if(name==='accred'){lyrOn[name]?buildAccredLayer():accredLG.clearLayers();}
     else if(name==='parking'){lyrOn[name]?buildParkingLayer():parkingLG.clearLayers();}
     else if(name==='rings'){lyrOn[name]?buildRingsLayer():ringsLG.clearLayers();}
     else if(name==='shuttles'){lyrOn[name]?buildShuttleLayer():shuttleLG.clearLayers();}
     else if(name==='delegation'){lyrOn[name]?buildDelegationLayer(currentDay):delegLG.clearLayers();}
+    if(typeof updateURLState==='function')updateURLState();
   } else {
     _origTogLyr(name);
   }
@@ -2987,7 +3213,7 @@ function buildRingsLayer(){
   // Draw rings around each AOC accommodation site
   var ringDists=[5000,10000,15000];
   var ringColors=['#2d6a6a','#d4721a','#c0392b'];
-  var ringLabels=['5km','10km','15km'];
+  var ringLabels=['5 km ≈ 15–20 min drive','10 km ≈ 30–35 min drive','15 km ≈ 45–55 min drive'];
   AOC_SITES.slice(0,4).forEach(function(site){ // main sites only
     ringDists.forEach(function(dist,ri){
       L.circle([site.lat,site.lng],{
@@ -3010,7 +3236,7 @@ function buildShuttleLayer(){
   SHUTTLE_ROUTES.forEach(function(route){
     var coords=route.stops.map(function(s){return[s.lat,s.lng];});
     // Draw route line
-    L.polyline(coords,{color:route.color,weight:4,opacity:0.85,dashArray:'8,5'})
+    L.polyline(coords,{color:route.color,weight:4,opacity:0.85,dashArray:'8,5',className:'flow-line'})
      .bindTooltip('<b style="font-size:11px">'+route.name+'</b>',{sticky:true})
      .addTo(shuttleLG);
     // Draw stop markers
@@ -3028,6 +3254,32 @@ function buildShuttleLayer(){
        .addTo(shuttleLG);
     });
   });
+}
+
+// ── Transfer alerts ────────────────────────────────────────────────────────
+// Venues hosting AUS sessions on the same day, ranked by estimated drive
+// time between them. With no per-session start times in the data yet, every
+// same-day pair is a potential transfer; long ones get flagged.
+function havKm(a,b){
+  var R=6371,dLat=(b.lat-a.lat)*Math.PI/180,dLng=(b.lng-a.lng)*Math.PI/180;
+  var s=Math.sin(dLat/2)*Math.sin(dLat/2)+Math.cos(a.lat*Math.PI/180)*Math.cos(b.lat*Math.PI/180)*Math.sin(dLng/2)*Math.sin(dLng/2);
+  return R*2*Math.atan2(Math.sqrt(s),Math.sqrt(1-s));
+}
+function estDriveMin(a,b){
+  // ~2.1 min/km effective in LA traffic plus 8 min park/walk overhead
+  return Math.round(8+havKm(a,b)*2.1);
+}
+function transferPairs(day){
+  var vs=VENUES.filter(function(v){
+    var s=AUS_SCHEDULE[v.id];
+    return s&&s.some(function(e){return e.day===day;});
+  });
+  var pairs=[];
+  for(var i=0;i<vs.length;i++)for(var j=i+1;j<vs.length;j++){
+    pairs.push({a:vs[i],b:vs[j],min:estDriveMin(vs[i],vs[j])});
+  }
+  pairs.sort(function(x,y){return y.min-x.min;});
+  return pairs;
 }
 
 // ── Delegation Overlay ─────────────────────────────────────────────────────
@@ -3065,6 +3317,13 @@ function buildDelegationLayer(day){
        evHtml+'</div>',{maxWidth:300})
      .addTo(delegLG);
   });
+  // Long same-day transfers drawn as dashed alert links (worst 6)
+  transferPairs(day).filter(function(p){return p.min>=35;}).slice(0,6).forEach(function(p){
+    var col=p.min>=60?'#c0392b':'#d4721a';
+    L.polyline([[p.a.lat,p.a.lng],[p.b.lat,p.b.lng]],{color:col,weight:2,opacity:0.55,dashArray:'3,6'})
+     .bindTooltip('<b style="font-size:11px;color:'+col+'">⚠ AUS same-day transfer · est. '+p.min+' min drive</b><br><span style="font-size:10px">'+p.a.name+' ↔ '+p.b.name+'</span>',{sticky:true})
+     .addTo(delegLG);
+  });
   var countEl=document.getElementById('day-count');
   if(countEl)countEl.textContent=count+' venues with AUS athletes';
 }
@@ -3082,11 +3341,13 @@ function toggleScheduleMode(){
       if(t)t.className='tgl on';
     }
   } else {
+    if(playTimer)togglePlayback();
     delegLG.clearLayers();
     lyrOn['delegation']=false;
     var t=document.getElementById('tg-delegation');
     if(t)t.className='tgl off';
   }
+  if(typeof updateURLState==='function')updateURLState();
 }
 
 function setDay(day){
@@ -3097,11 +3358,30 @@ function setDay(day){
   var lbl=document.getElementById('day-label');
   if(lbl)lbl.textContent=info.label;
   buildDelegationLayer(day);
+  if(typeof updateURLState==='function')updateURLState();
 }
 
 function changeDay(delta){
   var newDay=Math.max(-2,Math.min(16,currentDay+delta));
   setDay(newDay);
+}
+
+// Auto-play through the Games days (▶ in the schedule bar)
+var playTimer=null;
+function togglePlayback(){
+  var btn=document.getElementById('sched-play-btn');
+  if(playTimer){
+    clearInterval(playTimer);playTimer=null;
+    if(btn)btn.textContent='▶';
+    return;
+  }
+  if(!scheduleMode)toggleScheduleMode();
+  if(currentDay>=16)setDay(-2);
+  if(btn)btn.textContent='⏸';
+  playTimer=setInterval(function(){
+    if(currentDay>=16){togglePlayback();return;}
+    setDay(currentDay+1);
+  },RM?2500:1500);
 }
 
 // ── Favourites ─────────────────────────────────────────────────────────────
@@ -3110,11 +3390,24 @@ function toggleFav(vid){
   if(idx>=0)favourites.splice(idx,1); else favourites.push(vid);
   localStorage.setItem('la28_favs',JSON.stringify(favourites));
   renderFavourites();
+  var m=mks[vid];
+  if(m&&m.isPopupOpen&&m.isPopupOpen())m.getPopup().setContent(buildVenuePopup(VENUES.find(function(x){return x.id===vid;})));
+}
+
+function routeFavourites(){
+  var favs=favourites.map(function(vid){return VENUES.find(function(x){return x.id===vid;});}).filter(Boolean).slice(0,6);
+  if(favs.length<2)return;
+  if(!routePanelOpen)toggleRoutePanel();
+  routeStops=favs.map(function(v){return {id:v.id,name:v.name,lat:v.lat,lng:v.lng,color:ZC[v.zone]||'#64748b'};});
+  renderStops();
+  calcRoute();
 }
 
 function renderFavourites(){
   var el=document.getElementById('fav-list');
   if(!el)return;
+  var rfb=document.getElementById('route-favs-btn');
+  if(rfb)rfb.style.display=favourites.length>=2?'block':'none';
   if(!favourites.length){
     el.innerHTML='<div style="padding:8px 15px;font-size:11px;color:#a0aec0">Click ☆ on any venue to save</div>';
     return;
@@ -3131,35 +3424,32 @@ function renderFavourites(){
       '<span style="flex:1;font-size:11px">'+v.name+'</span>'+
       '<button onclick="event.stopPropagation();toggleFav('+vid+')" style="background:none;border:none;cursor:pointer;font-size:12px;color:#e8a827">★</button>';
     d.onclick=function(){
-      map.flyTo([v.lat,v.lng],14,{duration:0.8});
+      goTo([v.lat,v.lng],14,0.8);
       openVenueCard(v);
     };
     el.appendChild(d);
   });
 }
 
-// ── Patch venue popups to add fav button + accred badge ───────────────────
-// (rebuild popups with enhanced content)
-VENUES.forEach(function(v){
+// ── Venue popups: content is generated when the popup opens, so the
+//    favourite button, accreditation badges and schedule stay current ──────
+function buildVenuePopup(v){
   var c=ZC[v.zone]||'#64748b';
-  var m=mks[v.id];
-  if(!m)return;
   var isFav=favourites.indexOf(v.id)>=0;
-  // Find accred zone
   var vAccred=[];
   Object.keys(ACCRED_ZONES).forEach(function(k){
     if(ACCRED_ZONES[k].venues.indexOf(v.id)>=0)vAccred.push(k);
   });
   var accredHtml=vAccred.length?'<div style="display:flex;gap:4px;margin-bottom:6px">'+
     vAccred.map(function(k){return '<span style="background:'+ACCRED_ZONES[k].color+
-      ';color:#fff;font-size:9px;font-weight:800;padding:2px 6px;border-radius:4px">Zone '+k+'</span>';}).join('')+
+      ';color:#fff;font-size:10px;font-weight:800;padding:2px 6px;border-radius:4px">Zone '+k+'</span>';}).join('')+
     '</div>':'';
   var sports=v.sports.map(function(s){return '<div>\u00B7 '+s+'</div>';}).join('');
   var sch=SCHEDULE[v.id];
   var schHtml='';
   if(sch){
     schHtml+='<div style="border-top:1px solid #e2ddd8;margin:8px 0 6px;padding-top:4px">';
-    schHtml+='<div style="font-size:9px;font-weight:700;letter-spacing:1.4px;color:#a0aec0;text-transform:uppercase;margin-bottom:5px">Competition Schedule</div>';
+    schHtml+='<div style="font-size:10px;font-weight:700;letter-spacing:1.4px;color:#a0aec0;text-transform:uppercase;margin-bottom:5px">Competition Schedule</div>';
     schHtml+='<div style="font-size:10px;font-weight:600;color:'+c+';margin-bottom:5px">'+sch.dates+' (PT)</div>';
     var maxS=Math.min(sch.sessions.length,4);
     for(var si=0;si<maxS;si++){
@@ -3171,13 +3461,12 @@ VENUES.forEach(function(v){
     if(sch.note)schHtml+='<div style="font-size:10px;color:#a0aec0;font-style:italic;margin-top:4px">'+sch.note+'</div>';
     schHtml+='</div>';
   }
-  // Nearby hotels
   var nearbyHotels=AOC_SITES.filter(function(h){
     return Math.sqrt(Math.pow(h.lat-v.lat,2)+Math.pow(h.lng-v.lng,2))<0.15;
   }).slice(0,2);
   var hotelHtml=nearbyHotels.length?
     '<div style="border-top:1px solid #e2ddd8;margin:8px 0 4px;padding-top:6px">'+
-    '<div style="font-size:9px;font-weight:700;letter-spacing:1.4px;color:#a0aec0;text-transform:uppercase;margin-bottom:5px">Nearby AOC Hotels</div>'+
+    '<div style="font-size:10px;font-weight:700;letter-spacing:1.4px;color:#a0aec0;text-transform:uppercase;margin-bottom:5px">Nearby AOC Hotels</div>'+
     nearbyHotels.map(function(h){
       var dist=Math.round(Math.sqrt(Math.pow((h.lat-v.lat)*111,2)+Math.pow((h.lng-v.lng)*111*Math.cos(v.lat*Math.PI/180),2))*10)/10;
       return '<div style="font-size:11px;color:#2d3748;margin-bottom:3px">🏨 '+h.name+
@@ -3186,11 +3475,9 @@ VENUES.forEach(function(v){
 
   var favBtn='<button onclick="toggleFav('+v.id+')" style="background:none;border:1px solid #e2ddd8;border-radius:6px;padding:3px 10px;font-size:11px;cursor:pointer;color:#e8a827;font-family:inherit;margin-top:6px">'+(isFav?'\u2605 Saved':'\u2606 Save')+'</button>';
   var detailBtn='<button onclick="openVenueCard(VENUES.find(function(x){return x.id==='+v.id+';}));map.closePopup();" style="background:#2d4a5a;border:none;border-radius:6px;padding:4px 12px;font-size:11px;font-weight:700;cursor:pointer;color:#fff;font-family:inherit;margin-top:6px;margin-left:4px">Full Details &#9654;</button>';
-
   var shareBtn='<button onclick="shareRoute('+v.id+')" style="background:none;border:1px solid #e2ddd8;border-radius:6px;padding:3px 10px;font-size:11px;cursor:pointer;color:#4a9090;font-family:inherit;margin-top:6px;margin-left:4px">🔗 Route here</button>';
 
-  m.bindPopup(
-    '<div class="pu">'+
+  return '<div class="pu">'+
     '<div style="display:flex;align-items:flex-start;justify-content:space-between">'+
       '<div class="put" style="color:'+c+'">'+TLAB[v.type]+'</div>'+
     '</div>'+
@@ -3201,19 +3488,42 @@ VENUES.forEach(function(v){
     schHtml+
     hotelHtml+
     '<div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:4px">'+detailBtn+favBtn+shareBtn+'</div>'+
-    '</div>',
-    {maxWidth:320}
-  );
+    '</div>';
+}
+VENUES.forEach(function(v){
+  var m=mks[v.id];
+  if(!m)return;
+  m.bindPopup(function(){return buildVenuePopup(v);},{maxWidth:320});
 });
 
 renderFavourites();
+
+// ── GeoJSON export ─────────────────────────────────────────────────────────
+function exportGeoJSON(){
+  var feats=[];
+  function pt(lng,lat,props){feats.push({type:'Feature',geometry:{type:'Point',coordinates:[lng,lat]},properties:props});}
+  VENUES.forEach(function(v){
+    pt(v.lng,v.lat,{kind:'venue',id:v.id,name:v.name,zone:v.zone,type:v.type,sports:v.sports.join('; '),favourite:favourites.indexOf(v.id)>=0,dates:SCHEDULE[v.id]?SCHEDULE[v.id].dates:null});
+  });
+  VILLAGES.forEach(function(v){pt(v.lng,v.lat,{kind:'village',name:v.name,detail:v.sub});});
+  AOC_SITES.forEach(function(s){pt(s.lng,s.lat,{kind:'aoc-accommodation',name:s.name,total:s.total,athletes:s.athletes||0,officials:s.officials||0,tbt:s.tbt||0});});
+  if(routeLayer){
+    feats.push({type:'Feature',geometry:{type:'LineString',coordinates:routeLayer.getLatLngs().map(function(ll){return[ll.lng,ll.lat];})},properties:{kind:'planned-route',mode:routeMode}});
+  }
+  var blob=new Blob([JSON.stringify({type:'FeatureCollection',features:feats},null,1)],{type:'application/geo+json'});
+  var a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='la28-venues.geojson';
+  document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);
+}
 
 // ── Share Route ────────────────────────────────────────────────────────────
 function shareRoute(venueId){
   var v=VENUES.find(function(x){return x.id===venueId;});
   if(!v)return;
   // Build URL with venue coords for routing
-  var url=window.location.href.split('?')[0]+'?route_to='+venueId+'&lat='+v.lat+'&lng='+v.lng;
+  var url=window.location.href.split('#')[0].split('?')[0]+'?route_to='+venueId+window.location.hash;
   navigator.clipboard.writeText(url).then(function(){
     var t=document.getElementById('share-toast');
     t.classList.add('show');
@@ -3230,7 +3540,7 @@ function shareRoute(venueId){
   if(rid){
     setTimeout(function(){
       var v=VENUES.find(function(x){return x.id===parseInt(rid);});
-      if(v){map.flyTo([v.lat,v.lng],14,{duration:1});setTimeout(function(){openVenueCard(v);},1200);}
+      if(v){goTo([v.lat,v.lng],14,1);setTimeout(function(){openVenueCard(v);},RM?100:1200);}
     },1500);
   }
 })();
@@ -3251,8 +3561,11 @@ window.addEventListener('beforeprint',function(){
       '<td style="padding:5px 8px;border:1px solid #e2ddd8">'+(sch?sch.dates:'—')+'</td>';
     tbody.appendChild(tr);
   });
-  // Also AOC sites table
+  // Also AOC sites table (replace any copy from a previous print)
+  var prevAoc=document.getElementById('print-aoc-section');
+  if(prevAoc)prevAoc.remove();
   var aocSection=document.createElement('div');
+  aocSection.id='print-aoc-section';
   aocSection.innerHTML='<h3 style="font-family:sans-serif;margin:16px 0 8px">AOC Accommodation — People by Site</h3>'+
     '<table style="width:100%;border-collapse:collapse;font-family:sans-serif;font-size:11px">'+
     '<thead><tr style="background:#2d4a5a;color:#fff">'+
@@ -3360,18 +3673,31 @@ function fetchWeather(lat,lng,cb){
 // ANIMATED INTRO
 // ============================================================
 function runIntro(){
-  setTimeout(function(){
+  var ov=document.getElementById('intro-overlay');
+  var seen=false;
+  try{seen=!!localStorage.getItem('la28_intro_seen');localStorage.setItem('la28_intro_seen','1');}catch(e){}
+  // Skip entirely on repeat visits, reduced-motion, or when a shared view
+  // is encoded in the URL (the zoom-out would clobber the restored view)
+  var hasSharedView=/(^|[#&?])c=/.test(location.hash);
+  if(seen||RM){ov.style.display='none';return;}
+  var finished=false,timers=[];
+  function finish(fly){
+    if(finished)return;finished=true;
+    timers.forEach(clearTimeout);
+    ov.classList.add('fade-out');
+    if(fly&&!hasSharedView){
+      map.setView([34.02,-118.32],5,{animate:false});
+      setTimeout(function(){map.flyTo([34.02,-118.32],10,{duration:2.0,easeLinearity:0.25});},100);
+    }
+    setTimeout(function(){ov.style.display='none';},900);
+  }
+  ov.addEventListener('click',function(){finish(false);});
+  timers.push(setTimeout(function(){
     document.getElementById('intro-bar-fill').style.width='100%';
     document.getElementById('intro-label').textContent='Placing '+VENUES.length+' venues...';
-  },100);
-  setTimeout(function(){document.getElementById('intro-label').textContent='Ready';},2200);
-  setTimeout(function(){
-    var ov=document.getElementById('intro-overlay');
-    ov.classList.add('fade-out');
-    map.setView([34.02,-118.32],5,{animate:false});
-    setTimeout(function(){map.flyTo([34.02,-118.32],10,{duration:2.0,easeLinearity:0.25});},100);
-    setTimeout(function(){ov.style.display='none';},900);
-  },3000);
+  },100));
+  timers.push(setTimeout(function(){document.getElementById('intro-label').textContent='Ready';},2200));
+  timers.push(setTimeout(function(){finish(true);},3000));
 }
 
 // ============================================================
@@ -3423,13 +3749,14 @@ function openVenueCard(v){
     '</div>'+
     (meta.surf?'<div style="font-size:10px;color:#718096;margin-top:8px">Surface: '+meta.surf+'</div>':'')+
     '<div style="margin-top:8px">'+v.sports.map(function(s){
-      return '<span style="display:inline-block;background:'+c+'18;color:'+c+';font-size:9px;font-weight:700;padding:2px 7px;border-radius:10px;margin:2px 2px 0 0">'+s+'</span>';
+      return '<span style="display:inline-block;background:'+c+'18;color:'+c+';font-size:10px;font-weight:700;padding:2px 7px;border-radius:10px;margin:2px 2px 0 0">'+s+'</span>';
     }).join('')+'</div>';
 
   // Weather
   var wEl=document.getElementById('vc-weather-section');
-  wEl.innerHTML='<div class="vc-section-title">3-Day Forecast (Pacific Time)</div>'+
-    '<div class="vc-weather-row" id="vc-wx-days"><div style="color:#a0aec0;font-size:11px">Loading...</div></div>';
+  wEl.innerHTML='<div class="vc-section-title">Current 3-Day Forecast (PT)</div>'+
+    '<div class="vc-weather-row" id="vc-wx-days"><div style="color:#a0aec0;font-size:11px">Loading...</div></div>'+
+    '<div id="vc-wx-note"></div>';
   fetchWeather(v.lat,v.lng,function(w){
     if(!w){document.getElementById('vc-wx-days').innerHTML='<div style="color:#a0aec0;font-size:11px">Weather unavailable</div>';return;}
     var days=['Today','Tomorrow','Day 3'];
@@ -3446,6 +3773,15 @@ function openVenueCard(v){
         '</div>';
     }
     document.getElementById('vc-wx-days').innerHTML=h;
+    // Heat risk flag for outdoor venues — heat is the main weather concern
+    // for a late-July LA Games
+    var maxT=Math.round(w.temperature_2m_max[0]);
+    var heat='';
+    if(v.type==='outdoor'&&maxT>=32){
+      heat='<div style="margin-top:8px;font-size:10px;font-weight:700;color:#fff;background:'+(maxT>=35?'#c0392b':'#d4721a')+';display:inline-block;padding:3px 8px;border-radius:10px">🔥 '+(maxT>=35?'Extreme heat risk':'Heat risk')+' — outdoor venue</div>';
+    }
+    var noteEl=document.getElementById('vc-wx-note');
+    if(noteEl)noteEl.innerHTML=heat+'<div style="margin-top:6px;font-size:10px;color:#a0aec0">Live forecast for current dates. Games-time forecasts unlock closer to Jul 2028 — typical late-July LA: 24&ndash;29&deg;C, rain rare.</div>';
   });
 
   // AUS sessions
@@ -3501,7 +3837,7 @@ function openVenueCard(v){
   fb.textContent=favourites.indexOf(v.id)>=0?'★ Saved':'☆ Save';
 
   document.getElementById('venue-card').classList.add('open');
-  map.flyTo([v.lat,v.lng],Math.max(map.getZoom(),13),{duration:0.7});
+  goTo([v.lat,v.lng],Math.max(map.getZoom(),13),0.7);
 }
 
 function closeVenueCard(){
@@ -3568,25 +3904,33 @@ function renderGameDay(day){
   if(nextEv&&nv){
     cwEl.innerHTML='<div class="gd-countdown">'+
       '<div>'+
-        '<div style="font-size:9px;color:#4a6080;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px">Next AUS Session</div>'+
+        '<div style="font-size:10px;color:#4a6080;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px">Next AUS Session</div>'+
         '<div class="gd-countdown-title">'+nextEv.sport+'</div>'+
         '<div class="gd-countdown-sub">'+nv.name+'</div>'+
         '<div style="font-size:10px;color:#e8a827;margin-top:4px">'+nextEv.athletes.slice(0,3).join(', ')+'</div>'+
       '</div>'+
       '<div class="gd-countdown-units">'+
+        '<div class="gd-countdown-unit" id="gdc-d-unit" style="display:none"><div class="gd-countdown-num" id="gdc-d">--</div><div class="gd-countdown-lbl">days</div></div>'+
+        '<div class="gd-countdown-sep" id="gdc-d-sep" style="display:none">:</div>'+
         '<div class="gd-countdown-unit"><div class="gd-countdown-num" id="gdc-h">--</div><div class="gd-countdown-lbl">hrs</div></div>'+
         '<div class="gd-countdown-sep">:</div>'+
         '<div class="gd-countdown-unit"><div class="gd-countdown-num" id="gdc-m">--</div><div class="gd-countdown-lbl">min</div></div>'+
-        '<div class="gd-countdown-sep">:</div>'+
-        '<div class="gd-countdown-unit"><div class="gd-countdown-num" id="gdc-s">--</div><div class="gd-countdown-lbl">sec</div></div>'+
+        '<div class="gd-countdown-sep" id="gdc-s-sep">:</div>'+
+        '<div class="gd-countdown-unit" id="gdc-s-unit"><div class="gd-countdown-num" id="gdc-s">--</div><div class="gd-countdown-lbl">sec</div></div>'+
       '</div>'+
     '</div>';
     var target=new Date('2028-07-14T10:00:00-07:00');
     target.setDate(target.getDate()+day);
     function tick(){
       var diff=target-new Date(); if(diff<0)diff=0;
-      var h=Math.floor(diff/3600000),m=Math.floor((diff%3600000)/60000),s=Math.floor((diff%60000)/1000);
-      var hEl=document.getElementById('gdc-h'),mEl=document.getElementById('gdc-m'),sEl=document.getElementById('gdc-s');
+      var d=Math.floor(diff/86400000);
+      var h=Math.floor((diff%86400000)/3600000),m=Math.floor((diff%3600000)/60000),s=Math.floor((diff%60000)/1000);
+      var dEl=document.getElementById('gdc-d'),hEl=document.getElementById('gdc-h'),mEl=document.getElementById('gdc-m'),sEl=document.getElementById('gdc-s');
+      // Show a days unit (and drop seconds) until inside 48 hours
+      var far=diff>=172800000;
+      ['gdc-d-unit','gdc-d-sep'].forEach(function(id){var el=document.getElementById(id);if(el)el.style.display=far?'':'none';});
+      ['gdc-s-unit','gdc-s-sep'].forEach(function(id){var el=document.getElementById(id);if(el)el.style.display=far?'none':'';});
+      if(dEl)dEl.textContent=String(d);
       if(hEl)hEl.textContent=String(h).padStart(2,'0');
       if(mEl)mEl.textContent=String(m).padStart(2,'0');
       if(sEl)sEl.textContent=String(s).padStart(2,'0');
@@ -3632,6 +3976,27 @@ function renderGameDay(day){
   });
   if(!hasSess)ausEl.innerHTML='<div style="color:#4a6080;font-size:12px;padding:8px 0">No Australian sessions this day.</div>';
 
+  // Transfer alerts
+  var trHdr=document.getElementById('gd-transfer-hdr');
+  var trEl=document.getElementById('gd-transfers');
+  if(trEl){
+    trEl.innerHTML='';
+    var pairs=transferPairs(day).filter(function(p){return p.min>=35;}).slice(0,8);
+    if(pairs.length){
+      trHdr.style.display='';
+      pairs.forEach(function(p){
+        var col=p.min>=60?'#c0392b':'#d4721a';
+        var row=document.createElement('div');
+        row.className='gd-transfer-row';
+        row.innerHTML='<span class="gd-transfer-badge" style="background:'+col+'">'+p.min+' min</span>'+
+          '<span>'+p.a.name+' ↔ '+p.b.name+'<span style="color:#4a6080"> — both host AUS sessions this day; check session times allow the transfer</span></span>';
+        trEl.appendChild(row);
+      });
+    } else {
+      trHdr.style.display='none';
+    }
+  }
+
   // Timeline
   var tlEl=document.getElementById('gd-timeline-list'); tlEl.innerHTML='';
   var evs=[];
@@ -3673,6 +4038,82 @@ function renderGameDay(day){
 }
 
 buildZF();buildTL();buildSB();buildVL(VENUES);
+
+// ── Keyboard access ────────────────────────────────────────────────────────
+// Layer toggle rows: real switches for keyboard/screen-reader users
+document.querySelectorAll('#sb .ltr').forEach(function(r){
+  r.setAttribute('role','switch');
+  r.setAttribute('tabindex','0');
+  var tg=r.querySelector('.tgl');
+  r.setAttribute('aria-checked',tg&&tg.classList.contains('on')?'true':'false');
+  var lbl=r.querySelector('.ltl');
+  if(lbl)r.setAttribute('aria-label',lbl.textContent);
+  r.addEventListener('keydown',function(e){
+    if(e.key==='Enter'||e.key===' '){e.preventDefault();r.click();}
+  });
+});
+// Esc closes the topmost panel; "/" focuses search
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){
+    if(document.getElementById('venue-card').classList.contains('open')){closeVenueCard();return;}
+    if(document.getElementById('gameday-panel').classList.contains('open')){closeGameDay();return;}
+    if(routePanelOpen){toggleRoutePanel();return;}
+    if(scheduleMode){toggleScheduleMode();return;}
+    clearSel();
+  } else if(e.key==='/'){
+    var t=e.target;
+    if(!(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'))){
+      e.preventDefault();
+      var s=document.getElementById('srch');
+      if(s)s.focus();
+    }
+  }
+});
+
+// ── Shareable URL state ────────────────────────────────────────────────────
+// View, basemap, layers, zone filter and schedule day round-trip through the
+// hash so any link reproduces the exact ops view. (?route_to still works.)
+var _urlT=null;
+function updateURLState(){
+  clearTimeout(_urlT);
+  _urlT=setTimeout(function(){
+    var c=map.getCenter();
+    var parts=['c='+c.lat.toFixed(4)+','+c.lng.toFixed(4)+','+map.getZoom(),'s='+currentStyle];
+    var on=Object.keys(lyrOn).filter(function(k){return lyrOn[k];});
+    parts.push('ly='+on.join('.'));
+    if(activeGroup)parts.push('g='+encodeURIComponent(activeGroup));
+    if(scheduleMode)parts.push('d='+currentDay);
+    history.replaceState(null,'','#'+parts.join('&'));
+  },300);
+}
+map.on('moveend',updateURLState);
+(function applyURLState(){
+  if(!location.hash)return;
+  var p={};
+  location.hash.slice(1).split('&').forEach(function(kv){
+    var i=kv.indexOf('=');
+    if(i>0)p[kv.slice(0,i)]=decodeURIComponent(kv.slice(i+1));
+  });
+  if(p.s&&p.s!==currentStyle&&['light','dark','voyager'].indexOf(p.s)>=0)setMapStyle(p.s);
+  if(p.ly!==undefined){
+    var want=p.ly?p.ly.split('.'):[];
+    Object.keys(lyrOn).forEach(function(k){
+      var w=want.indexOf(k)>=0;
+      if(lyrOn[k]!==w)togLyr(k);
+    });
+  }
+  if(p.g&&ZONE_GROUPS.some(function(g){return g.label===p.g;}))setGrp(p.g);
+  if(p.d!==undefined&&!isNaN(parseInt(p.d,10))){
+    if(!scheduleMode)toggleScheduleMode();
+    setDay(Math.max(-2,Math.min(16,parseInt(p.d,10))));
+  }
+  if(p.c){
+    var a=p.c.split(',');
+    var lat=parseFloat(a[0]),lng=parseFloat(a[1]),z=parseInt(a[2],10);
+    if(isFinite(lat)&&isFinite(lng)&&isFinite(z))map.setView([lat,lng],z,{animate:false});
+  }
+})();
+
 runIntro();
 
 // ============================================================
@@ -3768,13 +4209,13 @@ function mobFilterVenues(q) {
         '<div style="font-size:13px;font-weight:600;color:var(--text)">'+v.name+'</div>'+
         '<div style="font-size:11px;color:var(--muted);margin-top:1px">'+v.sports.slice(0,2).join(' &middot; ')+'</div>'+
       '</div>'+
-      '<div style="font-size:9px;font-weight:700;background:'+c+'18;color:'+c+';padding:3px 8px;border-radius:10px;white-space:nowrap">'+v.zone+'</div>';
+      '<div style="font-size:10px;font-weight:700;background:'+c+'18;color:'+c+';padding:3px 8px;border-radius:10px;white-space:nowrap">'+v.zone+'</div>';
     row.onclick = function() {
       // Close sheet, fly to venue, open card
       document.getElementById('mob-venues-sheet').classList.remove('open');
       document.getElementById('mob-map-btn').classList.add('active');
       document.getElementById('mob-venues-btn').classList.remove('active');
-      map.flyTo([v.lat, v.lng], 14, {duration: 0.8});
+      goTo([v.lat, v.lng], 14, 0.8);
       setTimeout(function() { openVenueCard(v); }, 400);
     };
     el.appendChild(row);
@@ -3788,7 +4229,7 @@ function buildMobLayers() {
 
   // Zone filter
   var zSection = document.createElement('div');
-  zSection.style.cssText = 'padding:10px 16px 6px;font-size:9px;font-weight:700;letter-spacing:1.8px;color:var(--light);text-transform:uppercase;';
+  zSection.style.cssText = 'padding:10px 16px 6px;font-size:10px;font-weight:700;letter-spacing:1.8px;color:var(--light);text-transform:uppercase;';
   zSection.textContent = 'Filter by Zone';
   el.appendChild(zSection);
 
@@ -3808,7 +4249,7 @@ function buildMobLayers() {
 
   // Layer toggles
   var lSection = document.createElement('div');
-  lSection.style.cssText = 'padding:12px 16px 6px;font-size:9px;font-weight:700;letter-spacing:1.8px;color:var(--light);text-transform:uppercase;border-top:1px solid var(--border);margin-top:6px;';
+  lSection.style.cssText = 'padding:12px 16px 6px;font-size:10px;font-weight:700;letter-spacing:1.8px;color:var(--light);text-transform:uppercase;border-top:1px solid var(--border);margin-top:6px;';
   lSection.textContent = 'Map Layers';
   el.appendChild(lSection);
 
@@ -3865,6 +4306,12 @@ if (window.addEventListener) window.addEventListener('resize', function() {
   var mob = isMobile();
   var mobNav = document.getElementById('mobile-nav');
   if (mobNav) mobNav.style.display = mob ? 'flex' : 'none';
+  var lgnd = document.getElementById('map-legend');
+  if (lgnd && mob) {
+    lgnd.classList.add('collapsed');
+    var caret = document.getElementById('map-legend-caret');
+    if (caret) caret.textContent = '▸';
+  }
   // Invalidate map size after resize
   setTimeout(function() { map.invalidateSize(); }, 100);
 });
